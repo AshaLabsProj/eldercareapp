@@ -13,7 +13,7 @@ import {
 import type { Answers } from "@/lib/assessment/flow";
 import { content, say } from "@/lib/content";
 import type { Question } from "@/lib/content";
-import { clearPreview, savePreview, usePreview } from "@/lib/preview/store";
+import { clearPreviewAnswers, updatePreview, usePreview } from "@/lib/preview/store";
 import { categoryCode } from "@/lib/rules/engine";
 
 type Step = "intro" | "questions" | "done";
@@ -39,7 +39,7 @@ export function AssessmentFlow() {
   }
 
   function startOver() {
-    clearPreview();
+    clearPreviewAnswers();
     setIndex(0);
     setStep("questions");
   }
@@ -48,7 +48,12 @@ export function AssessmentFlow() {
     const updated: Answers = { ...answers, [question.id]: answer };
     const stillAsked = questionsToAsk(content.questions, updated, "lead");
     const last = index >= stillAsked.length - 1;
-    savePreview({ answers: answersThatCount(content.questions, updated, "lead"), submitted: thenAdvance && last });
+    const finished = thenAdvance && last;
+    updatePreview({
+      answers: answersThatCount(content.questions, updated, "lead"),
+      submitted: finished,
+      ...(finished ? { family: "mine" } : {}),
+    });
     if (!thenAdvance) return;
     if (last) setStep("done");
     else setIndex(index + 1);

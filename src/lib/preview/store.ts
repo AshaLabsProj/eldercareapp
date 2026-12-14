@@ -3,19 +3,31 @@
 import { useMemo, useSyncExternalStore } from "react";
 
 import type { Answers } from "@/lib/assessment/flow";
+import type { PlanChoices } from "@/lib/plan/build";
 
-// PREVIEW ONLY. Answers are kept in this browser tab and nowhere else. Nothing is sent to a server.
+// PREVIEW ONLY. Everything here is kept in this browser tab and nowhere else. Nothing is sent to a server.
 // This is replaced by real storage when the database is built.
 
-const KEY = "eldercare.preview.v1";
+const KEY = "eldercare.preview.v2";
 const listeners = new Set<() => void>();
+
+export interface PlanPreview extends PlanChoices {
+  /** The answer to the confidence question, 0 to 10 (rule R38). */
+  confidence?: number;
+}
 
 export interface PreviewState {
   answers: Answers;
   submitted: boolean;
+  /** Which sample family the side-by-side and plan screens are showing. */
+  family: string | null;
+  /** What has been ticked off and chosen on each family's plan. */
+  plans: Record<string, PlanPreview>;
 }
 
-const EMPTY: PreviewState = { answers: {}, submitted: false };
+const EMPTY: PreviewState = { answers: {}, submitted: false, family: null, plans: {} };
+
+let memory: string | null = null;
 
 function read(): string | null {
   try {
@@ -25,15 +37,23 @@ function read(): string | null {
   }
 }
 
-let memory: string | null = null;
+function parse(raw: string | null): PreviewState {
+  if (!raw) return EMPTY;
+  try {
+    return { ...EMPTY, ...(JSON.parse(raw) as Partial<PreviewState>) };
+  } catch {
+    return EMPTY;
+  }
+}
 
 function subscribe(listener: () => void) {
   listeners.add(listener);
   return () => listeners.delete(listener);
 }
 
-export function savePreview(state: PreviewState) {
-  memory = JSON.stringify(state);
+/** Changes part of the preview state, keeping the rest. */
+export function updatePreview(change: Partial<PreviewState>) {
+  memory = JSON.stringify({ ...parse(read() ?? memory), ...change });
   try {
     window.sessionStorage.setItem(KEY, memory);
   } catch {
@@ -42,30 +62,23 @@ export function savePreview(state: PreviewState) {
   listeners.forEach((listener) => listener());
 }
 
-export function clearPreview() {
-  memory = null;
-  try {
-    window.sessionStorage.removeItem(KEY);
-  } catch {
-    // nothing to clear
-  }
-  listeners.forEach((listener) => listener());
+/** Changes one family's plan choices, keeping the rest. */
+export function updatePlanPreview(familyId: string, change: Partial<PlanPreview>) {
+  const plans = parse(read() ?? memory).plans;
+  updatePreview({ plans: { ...plans, [familyId]: { ...plans[familyId], ...change } } });
 }
 
-/** The preview answers in this tab. `ready` is false until the browser has been asked. */
+/** Forgets the preview answers, keeping which sample family is on show. */
+export function clearPreviewAnswers() {
+  updatePreview({ answers: {}, submitted: false });
+}
+
+/** The preview state in this tab. `ready` is false until the browser has been asked. */
 export function usePreview(): PreviewState & { ready: boolean } {
   const raw = useSyncExternalStore(
     subscribe,
     () => read() ?? memory ?? "",
     () => null,
   );
-  return useMemo(() => {
-    if (raw === null) return { ...EMPTY, ready: false };
-    if (raw === "") return { ...EMPTY, ready: true };
-    try {
-      return { ...EMPTY, ...(JSON.parse(raw) as PreviewState), ready: true };
-    } catch {
-      return { ...EMPTY, ready: true };
-    }
-  }, [raw]);
+  return useMemo(() => ({ ...parse(raw), ready: raw !== null }), [raw]);
 }
