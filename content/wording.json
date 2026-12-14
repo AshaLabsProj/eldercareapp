@@ -108,5 +108,240 @@
     "key": "reveal.loved_one.body",
     "where": "Side-by-side view",
     "text": "Keep this in view as you plan. It is their life."
+  },
+  {
+    "key": "stage.getting_ahead.name",
+    "where": "Plan",
+    "text": "You are getting ahead of things"
+  },
+  {
+    "key": "stage.getting_ahead.body",
+    "where": "Plan",
+    "text": "Nothing is pressing. This is the best time to put things in place, calmly and in your own time."
+  },
+  {
+    "key": "stage.changing.name",
+    "where": "Plan",
+    "text": "Some things are changing"
+  },
+  {
+    "key": "stage.changing.body",
+    "where": "Plan",
+    "text": "You have noticed real changes. Here is where to start, one step at a time."
+  },
+  {
+    "key": "stage.crisis.name",
+    "where": "Plan",
+    "text": "There is a lot happening right now"
+  },
+  {
+    "key": "stage.crisis.body",
+    "where": "Plan",
+    "text": "For now, only what matters this week. Everything else will wait until things settle."
+  },
+  {
+    "key": "plan.title",
+    "where": "Plan",
+    "text": "Your shared plan"
+  },
+  {
+    "key": "plan.today.title",
+    "where": "Plan",
+    "text": "Do this today"
+  },
+  {
+    "key": "plan.today.body",
+    "where": "Plan",
+    "text": "This one is a phone call. The people who answer help families with exactly this, every day."
+  },
+  {
+    "key": "plan.this_week.title",
+    "where": "Plan",
+    "text": "This week"
+  },
+  {
+    "key": "plan.this_week.body",
+    "where": "Plan",
+    "text": "Worth doing in the next few days, before the rest."
+  },
+  {
+    "key": "plan.first_tasks.title",
+    "where": "Plan",
+    "text": "Before the rest"
+  },
+  {
+    "key": "plan.first_tasks.body",
+    "where": "Plan",
+    "text": "Only they can sign these, and it is easiest done soon. That is why they come first."
+  },
+  {
+    "key": "plan.first",
+    "where": "Plan",
+    "text": "Do this first"
+  },
+  {
+    "key": "plan.next",
+    "where": "Plan",
+    "text": "After that"
+  },
+  {
+    "key": "plan.steady",
+    "where": "Plan",
+    "text": "Nothing needed here right now. This looks steady."
+  },
+  {
+    "key": "plan.later.title",
+    "where": "Plan",
+    "text": "Later"
+  },
+  {
+    "key": "plan.later.body",
+    "where": "Plan",
+    "text": "These can wait. They will be here when you are ready."
+  },
+  {
+    "key": "plan.skipped.title",
+    "where": "Plan",
+    "text": "Set aside for now"
+  },
+  {
+    "key": "plan.crisis.kit.title",
+    "where": "Plan",
+    "text": "What helps most right now"
+  },
+  {
+    "key": "plan.crisis.hold",
+    "where": "Plan",
+    "text": "Everything else is on hold until things settle."
+  },
+  {
+    "key": "plan.crisis.settled",
+    "where": "Plan",
+    "text": "Things have settled"
+  },
+  {
+    "key": "plan.crisis.settled_note",
+    "where": "Plan",
+    "text": "Good to hear. Here is the full plan. When you can, it is worth everyone answering the questions again."
+  },
+  {
+    "key": "plan.done",
+    "where": "Plan, when a task is marked done",
+    "text": "Done. That is one more thing in place."
+  },
+  {
+    "key": "plan.confirm",
+    "where": "Plan, when a task is marked done",
+    "text": "To be sure it was done right, check with:"
+  },
+  {
+    "key": "plan.with_them",
+    "where": "Plan, on every task when the loved one wants to decide",
+    "text": "They want to make their own decisions. Do this with them, not for them."
+  },
+  {
+    "key": "plan.their_words",
+    "where": "Plan, on a task their answer bears on",
+    "text": "In their words"
+  },
+  {
+    "key": "plan.caregiver.title",
+    "where": "Plan",
+    "text": "And you"
+  },
+  {
+    "key": "plan.caregiver.body",
+    "where": "Plan",
+    "text": "You said this has felt like too much lately. Looking after yourself is part of the plan."
+  },
+  {
+    "key": "plan.readiness.title",
+    "where": "Plan",
+    "text": "What is already in place"
+  },
+  {
+    "key": "plan.readiness.summary",
+    "where": "Plan",
+    "text": "{done} of {total} things in place."
+  },
+  {
+    "key": "plan.readiness.category",
+    "where": "Plan",
+    "text": "{done} of {total} in place"
+  },
+  {
+    "key": "plan.readiness.none",
+    "where": "Plan",
+    "text": "Nothing needed right now"
+  },
+  {
+    "key": "plan.pace.title",
+    "where": "Plan",
+    "text": "Your pace"
+  },
+  {
+    "key": "plan.pace.body",
+    "where": "Plan",
+    "text": "Change this whenever life changes."
+  },
+  {
+    "key": "plan.lanes.title",
+    "where": "Plan",
+    "text": "Who looks after what"
+  },
+  {
+    "key": "plan.lanes.body",
+    "where": "Plan",
+    "text": "Each of you takes a lane, so nobody carries all of it."
+  },
+  {
+    "key": "plan.lane.health",
+    "where": "Plan",
+    "text": "Health and daily life"
+  },
+  {
+    "key": "plan.lane.money",
+    "where": "Plan",
+    "text": "Money"
+  },
+  {
+    "key": "plan.lane.legal",
+    "where": "Plan",
+    "text": "Legal and documents"
+  },
+  {
+    "key": "plan.lane.shared",
+    "where": "Plan",
+    "text": "Shared by everyone"
+  },
+  {
+    "key": "plan.lane.unassigned",
+    "where": "Plan",
+    "text": "Not decided yet"
+  },
+  {
+    "key": "plan.confidence.question",
+    "where": "Plan",
+    "text": "How confident are you that your family is prepared?"
+  },
+  {
+    "key": "plan.confidence.scale",
+    "where": "Plan",
+    "text": "0 is not at all. 10 is completely."
+  },
+  {
+    "key": "plan.confidence.thanks",
+    "where": "Plan",
+    "text": "Thank you. We will ask again in 30 days, so you can see how far you have come."
+  },
+  {
+    "key": "plan.recheck",
+    "where": "Plan",
+    "text": "Things change. It is worth everyone answering the questions again in about 3 months, or after a hospital stay or a fall."
+  },
+  {
+    "key": "plan.review.title",
+    "where": "Plan",
+    "text": "When the first steps are done"
   }
 ]
