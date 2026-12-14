@@ -34,8 +34,10 @@ The owner is not a coder. They manage the build by prompting and reviewing.
 
 ## Defaults (change only with the owner's agreement)
 
-- Next.js with TypeScript, mobile-first, no app-store app.
-- Postgres (Supabase) for data. Row-level access so a person only reads their own family's data.
+- Next.js with TypeScript, mobile-first, no app-store app. Read `AGENTS.md` before writing Next.js code:
+  this version differs from older ones.
+- Postgres (Supabase) for data. Tables are locked to browsers. All reads and writes go through the app's
+  server, which checks the person's invite link, so a person only reads their own family's data.
 - Each person joins through a private invite link. Sign-in by text code arrives with the texting milestone.
 - Text messages through Twilio, added in milestone 3 only.
 - USA only. Other countries later, as separate resource packs.
@@ -46,4 +48,6 @@ The owner is not a coder. They manage the build by prompting and reviewing.
 - `scripts/sheet_to_json.py` rebuilds the JSON from the sheet. Run it whenever the sheet changes.
 - `scripts/reference_scoring.py` the answer key for the rules.
 - `tests/scenarios.json` example families and their expected results.
+- `src/lib/content/` loads and validates the content. `src/lib/rules/` is the rule engine.
+- `supabase/migrations/` the database tables.
 - `docs/` the brief, build plan, data model, decisions, rule notes and source material.

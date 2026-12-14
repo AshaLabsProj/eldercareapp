@@ -2,13 +2,16 @@
 
 Build in this order. Each milestone ends with checks the owner can do without reading code.
 
-## Milestone 0: project setup
+## Milestone 0: project setup (done)
 
 - Create the app skeleton, the database, and a test runner.
 - Load `content/*.json` at build time and fail loudly if an ID referenced in one file is missing in another.
 - Port `tests/scenarios.json` into the test suite, calling a rule engine that does not exist yet.
 
 Checks: the app opens on a phone-sized screen. The test command runs and reports six failing scenarios.
+
+Left for the owner before Milestone 1: create a Supabase project and run
+`supabase/migrations/0001_initial_schema.sql` in it.
 
 ## Milestone 1: shared assessment and blind reveal
 

@@ -14,6 +14,7 @@
 | Sign-in | Private invite link in milestone 1, text code from milestone 3 | Lets the core be tested before carrier approval |
 | Texting | One to one, not a group chat bot | Much simpler to build and to get approved |
 | Loved one | Optional short version with its own invite link | Includes them without blocking the reveal |
+| Database access | Tables locked to browsers; the app's server checks the invite link on every request | One place enforces "blind, then reveal" |
 | Personal data | First name and phone number only | The interview: "we don't really need to collect their personal information" |
 
 ## Still open
