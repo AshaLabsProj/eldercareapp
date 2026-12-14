@@ -1,0 +1,186 @@
+[
+  {
+    "name": "Eldercare Locator",
+    "helps_with": "Find local services near them: meals, rides, in-home help, respite and the Area Agency on Aging.",
+    "link": "https://eldercare.acl.gov/home",
+    "phone": "800-677-1116",
+    "kind": "Local help",
+    "categories": [
+      "DL",
+      "CM",
+      "CC"
+    ],
+    "order": 1
+  },
+  {
+    "name": "Meals on Wheels America",
+    "helps_with": "Meal delivery and a friendly visit, through local programs.",
+    "link": "https://www.mealsonwheelsamerica.org",
+    "phone": "",
+    "kind": "Local help",
+    "categories": [
+      "DL",
+      "CM"
+    ],
+    "order": 2
+  },
+  {
+    "name": "Aging Life Care Association",
+    "helps_with": "Find a care manager for complex or long-distance situations. This is private pay.",
+    "link": "https://www.aginglifecare.org",
+    "phone": "",
+    "kind": "Local help",
+    "categories": [
+      "DL",
+      "CC"
+    ],
+    "order": 3
+  },
+  {
+    "name": "Medicare Care Compare",
+    "helps_with": "Compare home health agencies, nursing homes and other providers by quality.",
+    "link": "https://www.medicare.gov/care-compare/",
+    "phone": "",
+    "kind": "Home health",
+    "categories": [
+      "HM",
+      "DL"
+    ],
+    "order": 4
+  },
+  {
+    "name": "Family Caregiver Alliance",
+    "helps_with": "Support, education and state-by-state resources for family caregivers.",
+    "link": "https://www.caregiver.org",
+    "phone": "",
+    "kind": "Caregiver support",
+    "categories": [
+      "CC"
+    ],
+    "order": 5
+  },
+  {
+    "name": "Caregiver Action Network",
+    "helps_with": "Day-to-day caregiving help, and a help desk you can call.",
+    "link": "https://www.caregiveraction.org",
+    "phone": "855-227-3640",
+    "kind": "Caregiver support",
+    "categories": [
+      "CC"
+    ],
+    "order": 6
+  },
+  {
+    "name": "ARCH National Respite Network",
+    "helps_with": "Find someone to cover for you, so you can take a break.",
+    "link": "https://archrespite.org",
+    "phone": "",
+    "kind": "Caregiver support",
+    "categories": [
+      "CC"
+    ],
+    "order": 7
+  },
+  {
+    "name": "AARP caregiving",
+    "helps_with": "Checklists and guides for everyday caregiving.",
+    "link": "https://www.aarp.org/caregiving/",
+    "phone": "",
+    "kind": "Caregiver support",
+    "categories": [
+      "CC"
+    ],
+    "order": 8
+  },
+  {
+    "name": "Alzheimer's Association",
+    "helps_with": "A helpline open day and night, care planning and support groups for memory changes.",
+    "link": "https://www.alz.org",
+    "phone": "800-272-3900",
+    "kind": "Memory",
+    "categories": [
+      "MT"
+    ],
+    "order": 9
+  },
+  {
+    "name": "National Institute on Aging",
+    "helps_with": "Research-based health information on aging.",
+    "link": "https://www.nia.nih.gov",
+    "phone": "",
+    "kind": "Health information",
+    "categories": [
+      "HM",
+      "MT"
+    ],
+    "order": 10
+  },
+  {
+    "name": "Medicare.gov",
+    "helps_with": "Coverage, costs and plan comparisons.",
+    "link": "https://www.medicare.gov",
+    "phone": "",
+    "kind": "Coverage and benefits",
+    "categories": [
+      "MB",
+      "HM"
+    ],
+    "order": 11
+  },
+  {
+    "name": "State Health Insurance Assistance Program (SHIP)",
+    "helps_with": "Free one-to-one Medicare counseling. They do not sell insurance.",
+    "link": "https://www.shiphelp.org",
+    "phone": "",
+    "kind": "Coverage and benefits",
+    "categories": [
+      "MB"
+    ],
+    "order": 12
+  },
+  {
+    "name": "NCOA BenefitsCheckUp",
+    "helps_with": "Check for help with prescriptions, food, utilities and taxes.",
+    "link": "https://benefitscheckup.org",
+    "phone": "",
+    "kind": "Coverage and benefits",
+    "categories": [
+      "MB"
+    ],
+    "order": 13
+  },
+  {
+    "name": "National Academy of Elder Law Attorneys",
+    "helps_with": "Find an elder law attorney for wills, powers of attorney and planning for care costs.",
+    "link": "https://www.naela.org",
+    "phone": "",
+    "kind": "Legal and wishes",
+    "categories": [
+      "LD"
+    ],
+    "order": 14
+  },
+  {
+    "name": "The Conversation Project",
+    "helps_with": "Guides for talking about care wishes.",
+    "link": "https://theconversationproject.org",
+    "phone": "",
+    "kind": "Legal and wishes",
+    "categories": [
+      "LD"
+    ],
+    "order": 15
+  },
+  {
+    "name": "National Center on Elder Abuse",
+    "helps_with": "What to do about mistreatment, neglect or financial exploitation.",
+    "link": "https://ncea.acl.gov/home",
+    "phone": "",
+    "kind": "Safety",
+    "categories": [
+      "MB",
+      "CM"
+    ],
+    "order": 16
+  }
+]

@@ -1,6 +1,7 @@
 import documents from "@content/documents.json";
 import labels from "@content/labels.json";
 import questions from "@content/questions.json";
+import resources from "@content/resources.json";
 import rules from "@content/rules.json";
 import tasks from "@content/tasks.json";
 import wording from "@content/wording.json";
@@ -17,7 +18,7 @@ export type { WordingKey } from "./wording-keys";
  * Everything the app says and decides, loaded from content/*.json.
  * If the files disagree with each other, this throws, which stops the build.
  */
-export const content = { questions, rules, tasks, documents, labels, wording } as Content;
+export const content = { questions, rules, tasks, documents, labels, wording, resources } as Content;
 
 const problems = validateContent(content);
 if (problems.length > 0) {

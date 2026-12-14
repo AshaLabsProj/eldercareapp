@@ -343,5 +343,120 @@
     "key": "plan.review.title",
     "where": "Plan",
     "text": "When the first steps are done"
+  },
+  {
+    "key": "documents.title",
+    "where": "Documents page",
+    "text": "Where the important papers are"
+  },
+  {
+    "key": "documents.body",
+    "where": "Documents page",
+    "text": "For each one, note whether it exists and where it is kept. You are recording the place, not the contents."
+  },
+  {
+    "key": "documents.progress",
+    "where": "Documents page",
+    "text": "{known} of {total} located."
+  },
+  {
+    "key": "documents.all_found",
+    "where": "Documents page",
+    "text": "Every one located. If something happens, nobody will be searching."
+  },
+  {
+    "key": "documents.kit.title",
+    "where": "Documents page",
+    "text": "Needed first in an emergency"
+  },
+  {
+    "key": "documents.rest.title",
+    "where": "Documents page",
+    "text": "Everything else"
+  },
+  {
+    "key": "documents.no_numbers",
+    "where": "Documents page",
+    "text": "Write where it is kept, not what it says. Please leave out account, ID and insurance numbers, and passwords."
+  },
+  {
+    "key": "summary.title",
+    "where": "Visit summary",
+    "text": "What we have noticed"
+  },
+  {
+    "key": "summary.intro",
+    "where": "Visit summary",
+    "text": "A short summary to bring to an appointment. It lists what the family has seen. It is not a diagnosis."
+  },
+  {
+    "key": "summary.audience.doctor",
+    "where": "Visit summary",
+    "text": "For a doctor"
+  },
+  {
+    "key": "summary.audience.care_manager",
+    "where": "Visit summary",
+    "text": "For a care manager"
+  },
+  {
+    "key": "summary.who.title",
+    "where": "Visit summary",
+    "text": "Who contributed"
+  },
+  {
+    "key": "summary.context.title",
+    "where": "Visit summary",
+    "text": "Background"
+  },
+  {
+    "key": "summary.seen.title",
+    "where": "Visit summary",
+    "text": "What we have seen"
+  },
+  {
+    "key": "summary.seen.none",
+    "where": "Visit summary",
+    "text": "Nothing of concern noted in these areas."
+  },
+  {
+    "key": "summary.questions.title",
+    "where": "Visit summary",
+    "text": "Questions we would like to ask"
+  },
+  {
+    "key": "summary.their_words.title",
+    "where": "Visit summary",
+    "text": "In their own words"
+  },
+  {
+    "key": "summary.footer",
+    "where": "Visit summary",
+    "text": "Prepared by the family. These are observations to discuss, not medical or legal conclusions."
+  },
+  {
+    "key": "help.title",
+    "where": "Help page",
+    "text": "People who can help"
+  },
+  {
+    "key": "help.body",
+    "where": "Help page",
+    "text": "You do not have to be everything. These organizations are well regarded, and none of them paid to be listed here."
+  },
+  {
+    "key": "help.local_note",
+    "where": "Help page",
+    "text": "Most of them let you search by ZIP code or state, so you can find help near where your loved one lives."
+  },
+  {
+    "key": "help.for_you.title",
+    "where": "Help page",
+    "text": "For what you are working on"
+  },
+  {
+    "key": "help.all.title",
+    "where": "Help page",
+    "text": "Everything else"
   }
 ]

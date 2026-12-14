@@ -55,6 +55,7 @@ const sheet: Content = {
   documents: [],
   labels: [],
   wording: [],
+  resources: [],
 };
 
 const person = (name: string, answers: Record<string, string>, role: FamilyPerson["role"] = "Caregiver"): FamilyPerson => ({

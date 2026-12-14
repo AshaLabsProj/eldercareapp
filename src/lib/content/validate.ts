@@ -100,6 +100,14 @@ export function validateContent(content: Content): string[] {
     if (!label.shown_as) problems.push(`Label "${label.key}" has nothing in "Shown as".`);
   }
 
+  for (const name of duplicates(content.resources.map((r) => r.name))) problems.push(`Resource "${name}" is listed twice.`);
+  for (const resource of content.resources) {
+    if (!resource.link.startsWith("https://")) problems.push(`Resource "${resource.name}" needs a link that starts with https://.`);
+    for (const code of resource.categories) {
+      if (!categoryOfPrefix.has(code)) problems.push(`Resource "${resource.name}" lists category ${code}, which no question uses.`);
+    }
+  }
+
   const wordingText = new Map(content.wording.map((w) => [w.key, w.text]));
   for (const key of WORDING_KEYS) {
     if (!wordingText.get(key)) problems.push(`The Wording tab has no text for "${key}".`);

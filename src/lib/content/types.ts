@@ -76,6 +76,17 @@ export interface Wording {
   text: string;
 }
 
+/** An organisation families are sent to. `categories` are question ID prefixes such as HM or LD. */
+export interface Resource {
+  name: string;
+  helps_with: string;
+  link: string;
+  phone: string;
+  kind: string;
+  categories: string[];
+  order: number;
+}
+
 export interface Content {
   questions: Question[];
   rules: Rule[];
@@ -83,4 +94,5 @@ export interface Content {
   documents: DocumentItem[];
   labels: Label[];
   wording: Wording[];
+  resources: Resource[];
 }

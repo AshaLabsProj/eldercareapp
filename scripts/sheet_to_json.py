@@ -19,8 +19,9 @@ KEYS = {
                   "related_task"],
     "Labels": ["key", "shown_as", "meaning", "prompt", "order"],
     "Wording": ["key", "where", "text"],
+    "Resources": ["name", "helps_with", "link", "phone", "kind", "categories", "order"],
 }
-LISTS = {"links", "triggered_by"}
+LISTS = {"links", "triggered_by", "categories"}
 SLASH_LISTS = {"answer_options", "status_options"}
 
 
