@@ -43,3 +43,16 @@ body {
   outline: 3px solid var(--color-voice-1);
   outline-offset: 3px;
 }
+
+/* Printing the visit summary: plain white paper, smaller type, sensible margins. */
+@media print {
+  @page {
+    margin: 16mm;
+  }
+  html {
+    font-size: 78%; /* about 12.5px, so the summary fits one or two pages */
+  }
+  body {
+    background: #ffffff;
+  }
+}

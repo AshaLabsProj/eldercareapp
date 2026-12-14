@@ -1,24 +1,32 @@
 import Link from "next/link";
 
 const pages = [
-  { href: "/assessment", label: "Questions" },
+  { href: "/assessment", label: "The questions" },
   { href: "/reveal", label: "Side by side" },
-  { href: "/plan", label: "Plan" },
+  { href: "/plan", label: "The plan" },
+  { href: "/documents", label: "Where the papers are" },
+  { href: "/summary", label: "Summary for a visit" },
+  { href: "/help", label: "People who can help" },
 ];
 
 export function SiteHeader() {
   return (
-    <header className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 py-4">
+    <header className="relative flex items-center justify-between py-4 print:hidden">
       <Link href="/" className="text-base font-bold tracking-tight">
         Elder care app
       </Link>
-      <nav aria-label="Preview pages" className="flex gap-4 text-sm font-semibold text-ink-soft">
-        {pages.map((page) => (
-          <Link key={page.href} href={page.href} className="underline-offset-4 hover:underline">
-            {page.label}
-          </Link>
-        ))}
-      </nav>
+      <details className="group">
+        <summary className="cursor-pointer list-none rounded-xl border border-line bg-paper px-3 py-1.5 text-sm font-semibold [&::-webkit-details-marker]:hidden">
+          Menu
+        </summary>
+        <nav aria-label="Pages" className="absolute right-0 z-10 mt-2 flex w-64 flex-col rounded-2xl border border-line bg-paper p-2 shadow-lg shadow-ink/10">
+          {pages.map((page) => (
+            <Link key={page.href} href={page.href} className="rounded-xl px-3 py-2.5 font-semibold hover:bg-mist">
+              {page.label}
+            </Link>
+          ))}
+        </nav>
+      </details>
     </header>
   );
 }
