@@ -26,9 +26,15 @@ The Rules tab is written for people. Where it leaves room, the build follows the
 14. **Categories are identified by ID prefix** (HM, MT, DL, LD, MB, CM, CC), not by display name, so a
     category can be reworded in the sheet without touching the engine.
 
+15. **Follow-up questions are compared only when someone was asked.** Each person sees a category's
+    follow-ups only if their own core answers flagged it (R03), so siblings can see different follow-ups.
+    A follow-up nobody answered stays out of the side-by-side view. A person who was not asked counts as
+    "has not seen", so the row reads as a Blind spot, never as a disagreement.
+
 ## What the owner can change without a build session
 
 Question wording, weights, urgency, pass, answer options and links. Task and document rows. Category names.
+Everything on the Labels and Wording tabs except the Key column.
 
 Changing a rule itself (a threshold, the tie-break order, which categories set the stage) needs three edits
 together: the Rules tab, `src/lib/rules/config.ts`, and `scripts/reference_scoring.py`. Then regenerate the

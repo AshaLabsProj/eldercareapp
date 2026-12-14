@@ -16,8 +16,9 @@ The owner is not a coder. They manage the build by prompting and reviewing.
 
 ## Rules that do not bend
 
-1. **Content is data.** Every question, rule label, task and document name comes from `content/*.json`.
-   Never hardcode that text in components. The owner edits the content sheet, not the code.
+1. **Content is data.** Every question, rule label, task and document name comes from `content/*.json`,
+   and so does every sentence that carries tone (the Wording tab, read with `say()`). Never hardcode that
+   text in components. Short button and form labels may live in code. The owner edits the content sheet.
 2. **Rules decide, not AI.** Stage, levels, ranking and side-by-side labels come from a deterministic rule
    engine. No language model writes or ranks care advice. Every recommendation shows its source.
 3. **The answer key must pass.** `tests/scenarios.json` holds example families with expected results, produced by
@@ -36,6 +37,8 @@ The owner is not a coder. They manage the build by prompting and reviewing.
 
 - Next.js with TypeScript, mobile-first, no app-store app. Read `AGENTS.md` before writing Next.js code:
   this version differs from older ones.
+- The database is built last, at the owner's request. Until then screens run on sample families and
+  in-browser answers under `src/lib/preview/`. Do not add storage before the database milestone.
 - Postgres (Supabase) for data. Tables are locked to browsers. All reads and writes go through the app's
   server, which checks the person's invite link, so a person only reads their own family's data.
 - Each person joins through a private invite link. Sign-in by text code arrives with the texting milestone.
@@ -50,5 +53,7 @@ The owner is not a coder. They manage the build by prompting and reviewing.
 - `tests/scenarios.json` example families and their expected results.
 - `src/lib/content/` loads and validates the content. `src/lib/rules/` is the rule engine;
   its settings in `config.ts` mirror the Rules tab and `scripts/reference_scoring.py`. Change all three together.
+- `src/lib/assessment/` decides which questions to ask. `src/lib/reveal/` builds the side-by-side view.
+- `src/app/globals.css` holds the design notes: one typeface, the colours, and what each is for.
 - `supabase/migrations/` the database tables.
 - `docs/` the brief, build plan, data model, decisions, rule notes and source material.

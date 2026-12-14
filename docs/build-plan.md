@@ -10,22 +10,34 @@ Build in this order. Each milestone ends with checks the owner can do without re
 
 Checks: the app opens on a phone-sized screen. The test command runs and reports six failing scenarios.
 
-Left for the owner before Milestone 1: create a Supabase project and run
-`supabase/migrations/0001_initial_schema.sql` in it.
+The database itself is built last, at the owner's request. See the final milestone.
 
 ## Milestone 1: shared assessment and blind reveal
 
+The owner chose to build the database last. So this milestone is built on sample data first (1a), and the
+parts that need real storage wait for the final milestone (1b).
+
+### 1a. On sample data (done)
+
+- The rule engine exists and passes every scenario in the answer key.
+- One caregiver answers the core questions, one per screen. Follow-up questions appear for a category once
+  one of their core answers in it is its concern answer (rule R03). Answers stay in the browser tab.
+- The side-by-side view shows the sample families with the labels from R21 to R27, how often each person
+  sees the loved one, a conversation prompt on "Talk about it", "Blind spot" and "Find out", what each
+  caregiver is carrying, and the loved one's own answers in their own section.
+- Labels and the app's own sentences come from the Labels and Wording tabs of the content sheet.
+
+Checks: on a phone-sized screen you can answer every question and see your answers beside a sample sibling.
+The labels match what you would expect from the Rules tab. Every scenario passes.
+
+### 1b. With real storage (waits for the database milestone)
+
 - A lead creates a family: their first name, the loved one's first name or nickname, and the setup questions.
 - The lead gets a private invite link for each other caregiver, and one for the loved one's short version.
-- Each caregiver answers the core questions alone. Follow-up questions appear for a category once a core
-  question in it gets its concern answer (rule R03).
 - Answers stay hidden until everyone invited has submitted (R20). The lead can remove someone who will not answer.
-- The reveal shows answers side by side with the labels from R21 to R27, how often each person sees the loved
-  one, and a conversation prompt on "Talk about it" and "Blind spot" rows.
-- The rule engine exists and passes every scenario in the answer key. (Done: seven scenarios.)
+- The loved one's short version, including the "Up to 3" and "Text" answer types.
 
-Checks: two people on two phones complete it and neither can see the other's answers early. The reveal
-labels match what you would expect from the Rules tab. Every scenario passes.
+Checks: two people on two phones complete it and neither can see the other's answers early.
 
 ## Milestone 2: the plan
 
@@ -62,6 +74,13 @@ Checks: you receive one nudge for your open task, reply "done", and see it ticke
 - Recheck prompt every 3 months or after a hospital stay or fall (R37), and the outside review task (R41).
 
 Checks: the summary prints on one or two pages and contains no ID, account or insurance numbers.
+
+## Final milestone: the database
+
+- The owner creates a Supabase project and runs `supabase/migrations/0001_initial_schema.sql` in it.
+- Replace the preview storage (`src/lib/preview/`) with real storage behind the app's server.
+- Finish Milestone 1b, then re-run every earlier milestone's checks with two real people on two phones.
+- Milestone 3 (text nudges) needs phone numbers stored, so it comes after this.
 
 ## Before real families use it
 

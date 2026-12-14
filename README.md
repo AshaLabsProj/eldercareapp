@@ -2,8 +2,17 @@
 
 A web app that helps a family get on the same page about an aging parent, then work through one shared plan.
 
-**Where the build stands:** Milestone 0 is done (foundation). Milestone 1 is in progress: the rule engine
-is built and passes the answer key. The assessment screens and the side-by-side view come next. The plan is in `docs/build-plan.md`.
+**Where the build stands:** the rule engine, the question flow and the side-by-side view work on sample
+data. The plan screens (Milestone 2) are next. The database is built last, so nothing is saved yet: a
+preview user's answers stay in their browser tab. The plan is in `docs/build-plan.md`.
+
+## What you can try
+
+| Page | What it shows |
+|---|---|
+| `/` | The idea, with two real rows from a sample family |
+| `/assessment` | The questions, one per screen, with follow-ups when a category is flagged |
+| `/reveal` | The side-by-side view for seven sample families, or for your own preview answers beside a sample sibling |
 
 ## Run it
 
@@ -18,9 +27,9 @@ You need Node.js 22 or newer.
 | Build the version that would go live | `npm run build` |
 | Rebuild the content after the sheet changes | `npm run content` |
 
-**About the tests:** `npm test` should report everything passing. `tests/scenarios.test.ts` runs the seven
-example families from the answer key through the real content. `tests/engine.test.ts` pins down the edges
-of each rule on a small made-up sheet, so it keeps working when the real sheet is edited.
+**About the tests:** `npm test` should report everything passing. The example families from the answer
+key run through the real content (`scenarios.test.ts`). Rule edges, question order and the side-by-side
+view each have their own tests.
 
 ## When the content sheet changes
 
@@ -32,9 +41,8 @@ stop and list the problems in plain language.
 
 ## The database
 
-The tables are written out in `supabase/migrations/0001_initial_schema.sql`, but no database exists yet.
-Before Milestone 1 the owner creates a Supabase project and copies `.env.example` to `.env.local` with its
-two values.
+Built last. The tables are written out in `supabase/migrations/0001_initial_schema.sql`, but no database
+exists yet. Everything under `src/lib/preview/` is temporary and is replaced when it does.
 
 ## What is where
 
@@ -43,11 +51,15 @@ two values.
 | `CLAUDE.md` | Standing instructions for every build session |
 | `AGENTS.md` | Notes from Next.js about its current conventions |
 | `docs/` | Product brief, build plan, data model, decisions, rule notes, source material |
-| `content/` | Questions, rules, tasks and documents as JSON, plus the sheet they came from |
+| `content/` | Questions, rules, tasks, documents, labels and wording as JSON, plus the sheet they came from |
 | `src/app/` | The pages |
+| `src/components/` | The screens' building blocks |
+| `src/lib/assessment/` | Which questions to ask, and in what order |
+| `src/lib/reveal/` | Works out what the side-by-side view shows |
+| `src/lib/preview/` | Temporary: sample families and in-browser answers, until the database exists |
 | `src/lib/content/` | Loads the content and checks that its IDs agree |
 | `src/lib/rules/` | The rule engine: `config.ts` holds the settings from the Rules tab, `engine.ts` applies them |
-| `tests/` | Content checks, rule edge cases, and the seven example families |
+| `tests/` | Content checks, rule edges, question order, the side-by-side view, and the example families |
 | `scripts/` | Sheet-to-JSON converter and the rules answer key |
 | `supabase/migrations/` | The database tables |
 
