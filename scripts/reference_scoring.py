@@ -77,11 +77,19 @@ def evaluate(scenario, questions):
         for q in questions:
             if q["in_side_by_side"] != "Yes" or not q["weight"]:
                 continue
-            given = [ans(p, q) for p in caregivers]
-            clear = {a for a in given if a not in UNSEEN}     # includes answers like "Doesn't drive"
+            if q["pass"] == "Follow-up":
+                # Follow-ups are only shown to a person whose own answers flagged the category (R03).
+                # If nobody answered one it is left out; a person who was not asked counts as "has not seen".
+                given = [p["answers"].get(q["id"]) for p in caregivers]
+                if all(a is None for a in given):
+                    continue
+            else:
+                given = [ans(p, q) for p in caregivers]
+            unseen = [a for a in given if a is None or a in UNSEEN]
+            clear = {a for a in given if a is not None and a not in UNSEEN}  # includes "Doesn't drive"
             if len(clear) >= 2:                               # R22: two different clear answers
                 label = "Talk about it"
-            elif clear and any(a in UNSEEN for a in given):   # R23
+            elif clear and unseen:                            # R23
                 label = "Blind spot"
             elif not clear:                                   # R24
                 label = "Find out"

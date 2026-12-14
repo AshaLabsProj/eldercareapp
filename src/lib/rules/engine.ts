@@ -11,7 +11,7 @@ export function categoryCode(id: string): string {
 const isUnseen = (answer: string) => (RULES.unseenAnswers as readonly string[]).includes(answer);
 
 /** An unanswered question counts as the first answer that raises no concern (rule note 1). */
-function defaultAnswer(q: Question): string {
+export function defaultAnswer(q: Question): string {
   return q.answer_options.find((option) => option !== q.concern_answer && !isUnseen(option)) ?? "";
 }
 
@@ -39,12 +39,18 @@ export function revealLabels(family: FamilyInput, content: Content): Record<stri
 
   for (const q of content.questions) {
     if (q.in_side_by_side !== RULES.comparedInReveal || q.weight === 0) continue;
-    const given = caregivers.map((person) => answerOf(person, q));
-    const clear = new Set(given.filter((answer) => !isUnseen(answer)));
+    // Follow-ups are only shown to a person whose own answers flagged the category (R03). If nobody
+    // answered one it is left out, and a person who was not asked counts as "has not seen" (rule note 15).
+    const followUp = q.pass === "Follow-up";
+    const given: (string | undefined)[] = caregivers.map((person) => (followUp ? person.answers[q.id] : answerOf(person, q)));
+    if (given.every((answer) => answer === undefined)) continue;
+
+    const notSeen = (answer: string | undefined) => answer === undefined || isUnseen(answer);
+    const clear = new Set(given.filter((answer) => !notSeen(answer)));
     const sharedGap = (RULES.sharedGapCategories as readonly string[]).includes(categoryCode(q.id));
 
     if (clear.size >= 2) labels[q.id] = "Talk about it"; // R22
-    else if (clear.size === 1 && given.some(isUnseen)) labels[q.id] = "Blind spot"; // R23
+    else if (clear.size === 1 && given.some(notSeen)) labels[q.id] = "Blind spot"; // R23
     else if (clear.size === 0) labels[q.id] = "Find out"; // R24
     else if (sharedGap && given.every((answer) => answer === q.concern_answer)) labels[q.id] = "Shared gap"; // R25
     else labels[q.id] = "Aligned"; // R21

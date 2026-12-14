@@ -23,6 +23,7 @@ function q(id: string, category: string, concern: string, weight: number, extra:
     why_we_ask: "",
     source: "",
     links: [],
+    answer_type: "One",
     ...extra,
   };
 }
@@ -33,6 +34,7 @@ const sheet: Content = {
     q("HM2", "Health", "No", 2),
     q("HM3", "Health", "Yes", 2),
     q("HM4", "Health", "Yes", 1),
+    q("HM5", "Health", "Yes", 2, { pass: "Follow-up" }),
     q("MT1", "Memory", "Yes", 2),
     q("MT2", "Memory", "Yes", 1),
     q("DL4", "Daily living", "Yes", 3, {
@@ -51,6 +53,8 @@ const sheet: Content = {
   rules: [],
   tasks: [],
   documents: [],
+  labels: [],
+  wording: [],
 };
 
 const person = (name: string, answers: Record<string, string>, role: FamilyPerson["role"] = "Caregiver"): FamilyPerson => ({
@@ -192,6 +196,13 @@ describe("side-by-side labels", () => {
   it("treats 'drives with problems' against 'doesn't drive' as something to talk about", () => {
     expect(labels({ DL4: "Yes" }, { DL4: "Doesn't drive" }).DL4).toBe("Talk about it");
     expect(labels({ DL4: "Doesn't drive" }, { DL4: "Doesn't drive" }).DL4).toBe("Aligned");
+  });
+
+  it("compares a follow-up only when someone was asked it, and treats 'not asked' as not seen", () => {
+    expect(labels({}, {}).HM5).toBeUndefined();
+    expect(labels({ HM5: "Yes" }, {}).HM5).toBe("Blind spot");
+    expect(labels({ HM5: "Yes" }, { HM5: "No" }).HM5).toBe("Talk about it");
+    expect(labels({ HM5: "No" }, { HM5: "No" }).HM5).toBe("Aligned");
   });
 
   it("leaves caregiver-load questions and the loved one out of the comparison", () => {
