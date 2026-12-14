@@ -2,9 +2,9 @@
 
 A web app that helps a family get on the same page about an aging parent, then work through one shared plan.
 
-**Where the build stands:** the rule engine, the question flow and the side-by-side view work on sample
-data. The plan screens (Milestone 2) are next. The database is built last, so nothing is saved yet: a
-preview user's answers stay in their browser tab. The plan is in `docs/build-plan.md`.
+**Where the build stands:** the question flow, the side-by-side view and the plan all work on sample
+data (Milestones 1a and 2). Text nudges and the database come next. Nothing is saved yet: a preview user's
+answers and plan choices stay in their browser tab. The plan is in `docs/build-plan.md`.
 
 ## What you can try
 
@@ -13,6 +13,7 @@ preview user's answers stay in their browser tab. The plan is in `docs/build-pla
 | `/` | The idea, with two real rows from a sample family |
 | `/assessment` | The questions, one per screen, with follow-ups when a category is flagged |
 | `/reveal` | The side-by-side view for seven sample families, or for your own preview answers beside a sample sibling |
+| `/plan` | The plan that follows: what to do first, what waits, what is in place, pace and lanes |
 
 ## Run it
 
@@ -56,10 +57,11 @@ exists yet. Everything under `src/lib/preview/` is temporary and is replaced whe
 | `src/components/` | The screens' building blocks |
 | `src/lib/assessment/` | Which questions to ask, and in what order |
 | `src/lib/reveal/` | Works out what the side-by-side view shows |
+| `src/lib/plan/` | Works out the plan: which tasks show, in what order, and what is open at each pace |
 | `src/lib/preview/` | Temporary: sample families and in-browser answers, until the database exists |
 | `src/lib/content/` | Loads the content and checks that its IDs agree |
 | `src/lib/rules/` | The rule engine: `config.ts` holds the settings from the Rules tab, `engine.ts` applies them |
-| `tests/` | Content checks, rule edges, question order, the side-by-side view, and the example families |
+| `tests/` | Content checks, rule edges, question order, the side-by-side view, the plan, and the example families |
 | `scripts/` | Sheet-to-JSON converter and the rules answer key |
 | `supabase/migrations/` | The database tables |
 

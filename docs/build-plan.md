@@ -39,20 +39,23 @@ The labels match what you would expect from the Rules tab. Every scenario passes
 
 Checks: two people on two phones complete it and neither can see the other's answers early.
 
-## Milestone 2: the plan
+## Milestone 2: the plan (done on sample data)
 
 - Show the stage, the top three categories, and one "do this first" task per category (R10 to R19).
 - Each task card shows time, cost, who confirms it, what to ask them, what to ask or observe with the loved
-  one, the document involved, and where to go with a link.
-- Today and This week tasks appear above the plan with their phone number.
+  one, the document involved, and its source with a link.
+- Today and This week tasks appear above the plan, with phone numbers as tap-to-call links.
 - Crisis mode shows only Today tasks, Crisis kit tasks and T-HM4 until the lead marks "things have settled".
 - Lanes with owners when two or more people share the work, and the pace setting (R28 to R31).
 - Marking a task done shows its "who confirms it" step (R40).
-- Readiness view: progress by category, worded as readiness, never as risk.
-- Ask the confidence question on day 1 and day 30 (R38).
+- Readiness view: what is already in place by category, worded as readiness, never as risk.
+- The confidence question (R38) and the outside review once the first steps are done (R41).
 
-Checks: each example family in the answer key, entered by hand, shows the stage and top three in
+Checks (both are automated in `tests/plan.test.ts`): each example family shows the stage and top three in
 `tests/scenarios.json`. A solo caregiver on Gentle pace sees exactly one open task.
+
+Waits for the database milestone: asking the confidence question again on day 30, and plan choices
+(done, pace, lane owners) being shared between people instead of kept in one browser tab.
 
 ## Milestone 3: text nudges
 

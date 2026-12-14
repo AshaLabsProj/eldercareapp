@@ -31,6 +31,27 @@ The Rules tab is written for people. Where it leaves room, the build follows the
     A follow-up nobody answered stays out of the side-by-side view. A person who was not asked counts as
     "has not seen", so the row reads as a Blind spot, never as a disagreement.
 
+## The plan (Milestone 2)
+
+16. **In a crisis, unknown counts as "show it".** The crisis kit shows a crisis-kit task when its question
+    was flagged, and also when its only questions are follow-ups nobody was asked, since we cannot tell
+    whether it is in place.
+17. **Only flagged tasks appear.** A task shows when one of its "Triggered by" questions got its concern
+    answer. A category with nothing flagged reads "Nothing needed here right now".
+18. **The signing documents sit above the top three (R13).** They appear under "Before the rest". The top
+    three keeps the order in the answer key.
+19. **One person defaults to the gentle pace (R28)**, whatever they answered. They can still speed up from
+    the plan screen. On the gentle pace exactly one task is open: urgent tasks first, then the first step
+    of each group in order, then the rest.
+20. **A This week or Today task is always open** on the steady and fast paces.
+21. **Once things have settled (R19)**, the plan is ordered by the stage the family would be in without the
+    crisis triggers.
+22. **Under 65 (R32)** the two Medicare tasks are hidden. The Rules tab says to replace them with "check
+    current health coverage", but the Tasks tab has no such row yet.
+23. **Their own words on a task (R27)** come from the "Linked tasks or rules" column of the loved one's
+    questions. Today only LO3 links to a task (T-LD1).
+24. **Readiness counts flagged tasks**, urgent ones included: done out of total, per category.
+
 ## What the owner can change without a build session
 
 Question wording, weights, urgency, pass, answer options and links. Task and document rows. Category names.
@@ -40,5 +61,5 @@ Changing a rule itself (a threshold, the tie-break order, which categories set t
 together: the Rules tab, `src/lib/rules/config.ts`, and `scripts/reference_scoring.py`. Then regenerate the
 answer key with `python3 scripts/reference_scoring.py --write` and run `npm test`.
 
-Not in the answer key yet, so write tests as you build them: follow-up questions (R03), crisis mode content
-(R18), pace (R28 to R30), tailoring (R32 to R35), nudges (R39).
+Not in the answer key, covered by their own tests instead: follow-up questions (`tests/flow.test.ts`),
+crisis mode, pace, tailoring, lanes and readiness (`tests/plan.test.ts`). Still to come: nudges (R39).
