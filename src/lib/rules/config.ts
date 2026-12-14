@@ -58,6 +58,8 @@ export const RULES = {
   decidesThemselves: { question: "LO6", answer: "I decide" },
   /** R41: offered once the first steps are done. */
   outsideReview: "T-WP1",
+  /** Setup answers shown as background on the visit summary, in this order. */
+  summaryBackground: ["SU6", "SU2", "SU7", "SU3"],
   /** Rule and setup IDs that can appear in a task's "Triggered by" column. */
   taskTriggers: { recentEvent: "SU3", sharedWork: "R31", memoryDiagnosis: "R33" },
 } as const;

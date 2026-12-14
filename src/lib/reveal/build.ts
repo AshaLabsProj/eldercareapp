@@ -49,7 +49,8 @@ function shownAnswer(person: FamilyPerson, q: Question): string | null {
   return q.pass === "Core" ? defaultAnswer(q) : null;
 }
 
-function rowFor(q: Question, people: FamilyPerson[]): RevealRow {
+/** One question with each person's answer beside it. */
+export function rowFor(q: Question, people: FamilyPerson[]): RevealRow {
   const answers = people.map((person) => ({ name: person.name, answer: shownAnswer(person, q) }));
   const same = answers.every((a) => a.answer !== null && a.answer === answers[0].answer);
   return { question: q, answers, same };

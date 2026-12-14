@@ -3,6 +3,7 @@
 import { useMemo, useSyncExternalStore } from "react";
 
 import type { Answers } from "@/lib/assessment/flow";
+import type { DocumentNote, DocumentNotes } from "@/lib/documents/build";
 import type { PlanChoices } from "@/lib/plan/build";
 
 // PREVIEW ONLY. Everything here is kept in this browser tab and nowhere else. Nothing is sent to a server.
@@ -23,9 +24,11 @@ export interface PreviewState {
   family: string | null;
   /** What has been ticked off and chosen on each family's plan. */
   plans: Record<string, PlanPreview>;
+  /** Where each family's documents are kept. Places only, never contents. */
+  documents: Record<string, DocumentNotes>;
 }
 
-const EMPTY: PreviewState = { answers: {}, submitted: false, family: null, plans: {} };
+const EMPTY: PreviewState = { answers: {}, submitted: false, family: null, plans: {}, documents: {} };
 
 let memory: string | null = null;
 
@@ -66,6 +69,13 @@ export function updatePreview(change: Partial<PreviewState>) {
 export function updatePlanPreview(familyId: string, change: Partial<PlanPreview>) {
   const plans = parse(read() ?? memory).plans;
   updatePreview({ plans: { ...plans, [familyId]: { ...plans[familyId], ...change } } });
+}
+
+/** Changes what is noted about one of a family's documents, keeping the rest. */
+export function updateDocumentPreview(familyId: string, document: string, change: DocumentNote) {
+  const documents = parse(read() ?? memory).documents;
+  const mine = documents[familyId] ?? {};
+  updatePreview({ documents: { ...documents, [familyId]: { ...mine, [document]: { ...mine[document], ...change } } } });
 }
 
 /** Forgets the preview answers, keeping which sample family is on show. */

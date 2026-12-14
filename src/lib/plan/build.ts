@@ -69,7 +69,8 @@ export interface Plan {
   openCount: number;
 }
 
-const taskCode = (task: Task) => categoryCode(task.id.replace(/^T-/, ""));
+/** "T-HM1" belongs to category "HM". */
+export const taskCode = (task: Task) => categoryCode(task.id.replace(/^T-/, ""));
 
 function paceFromSetup(answer: string | undefined): Pace | undefined {
   if (!answer) return undefined;
