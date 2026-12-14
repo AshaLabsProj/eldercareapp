@@ -2,9 +2,10 @@
 
 A web app that helps a family get on the same page about an aging parent, then work through one shared plan.
 
-**Where the build stands:** the question flow, the side-by-side view and the plan all work on sample
-data (Milestones 1a and 2). Text nudges and the database come next. Nothing is saved yet: a preview user's
-answers and plan choices stay in their browser tab. The plan is in `docs/build-plan.md`.
+**Where the build stands:** every screen that can work without a database is built on sample data
+(Milestones 1a, 2 and 4). What is left needs real storage: two people on two phones, text nudges, and
+anything that depends on dates. Nothing is saved yet: a preview user's answers, plan choices and document
+notes stay in their browser tab. The plan is in `docs/build-plan.md`.
 
 ## What you can try
 
@@ -14,6 +15,9 @@ answers and plan choices stay in their browser tab. The plan is in `docs/build-p
 | `/assessment` | The questions, one per screen, with follow-ups when a category is flagged |
 | `/reveal` | The side-by-side view for seven sample families, or for your own preview answers beside a sample sibling |
 | `/plan` | The plan that follows: what to do first, what waits, what is in place, pace and lanes |
+| `/documents` | The document locator: whether each paper exists and where it is kept |
+| `/summary` | A one or two page summary to print for a doctor or care manager |
+| `/help` | National organisations and locators, with the most relevant first |
 
 ## Run it
 
@@ -52,12 +56,13 @@ exists yet. Everything under `src/lib/preview/` is temporary and is replaced whe
 | `CLAUDE.md` | Standing instructions for every build session |
 | `AGENTS.md` | Notes from Next.js about its current conventions |
 | `docs/` | Product brief, build plan, data model, decisions, rule notes, source material |
-| `content/` | Questions, rules, tasks, documents, labels and wording as JSON, plus the sheet they came from |
+| `content/` | Questions, rules, tasks, documents, labels, wording and resources as JSON, plus the sheet they came from |
 | `src/app/` | The pages |
 | `src/components/` | The screens' building blocks |
 | `src/lib/assessment/` | Which questions to ask, and in what order |
 | `src/lib/reveal/` | Works out what the side-by-side view shows |
 | `src/lib/plan/` | Works out the plan: which tasks show, in what order, and what is open at each pace |
+| `src/lib/documents/`, `summary/`, `help/` | Work out the document locator, the visit summary and the help page |
 | `src/lib/preview/` | Temporary: sample families and in-browser answers, until the database exists |
 | `src/lib/content/` | Loads the content and checks that its IDs agree |
 | `src/lib/rules/` | The rule engine: `config.ts` holds the settings from the Rules tab, `engine.ts` applies them |

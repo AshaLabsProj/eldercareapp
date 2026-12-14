@@ -54,7 +54,8 @@ The owner is not a coder. They manage the build by prompting and reviewing.
 - `src/lib/content/` loads and validates the content. `src/lib/rules/` is the rule engine;
   its settings in `config.ts` mirror the Rules tab and `scripts/reference_scoring.py`. Change all three together.
 - `src/lib/assessment/` decides which questions to ask. `src/lib/reveal/` builds the side-by-side view.
-  `src/lib/plan/` builds the plan. All three are plain functions with tests; components only draw their output.
+  `src/lib/plan/` builds the plan. `src/lib/documents/`, `summary/` and `help/` build the other screens.
+  All are plain functions with tests; components only draw their output.
 - `src/app/globals.css` holds the design notes: one typeface, the colours, and what each is for.
 - `supabase/migrations/` the database tables.
 - `docs/` the brief, build plan, data model, decisions, rule notes and source material.

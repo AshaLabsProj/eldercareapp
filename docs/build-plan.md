@@ -68,15 +68,22 @@ Waits for the database milestone: asking the confidence question again on day 30
 
 Checks: you receive one nudge for your open task, reply "done", and see it ticked in the app.
 
-## Milestone 4: locators, documents, summary
+## Milestone 4: locators, documents, summary (done on sample data)
 
-- Local help: link out to the national locators named in the Tasks tab. No directory of our own.
-- Document locator: for each row in `documents.json`, record status and where it is kept. Location text only.
-- Printable summary for a doctor or care manager visit: what each person has seen, the open questions, the
-  loved one's own answers.
-- Recheck prompt every 3 months or after a hospital stay or fall (R37), and the outside review task (R41).
+- Local help: a page of national organisations and locators from the Resources tab, with the ones that
+  match what the family is working on first. No directory of our own, no paid listings.
+- Document locator: for each row in `documents.json`, record status and where it is kept. Location text
+  only. Text that looks like an ID, account or phone number is not kept.
+- Printable summary for a doctor or care manager visit: who contributed, background, what each person has
+  seen, questions to ask, and the loved one's own answers. A doctor's version leaves out legal and money.
+- The outside review task (R41) was built with the plan in Milestone 2.
 
-Checks: the summary prints on one or two pages and contains no ID, account or insurance numbers.
+Checks: the summary prints on one or two pages and contains no ID, account or insurance numbers. Both were
+checked: every sample family prints on one page, a family with every question flagged prints on two, and
+`tests/milestone4.test.ts` scans every sample summary for number-like text.
+
+Waits for the database milestone: the recheck prompt after 3 months or a hospital stay (R37), which needs
+dates stored, and document notes being shared between people.
 
 ## Final milestone: the database
 

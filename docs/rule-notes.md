@@ -52,10 +52,23 @@ The Rules tab is written for people. Where it leaves room, the build follows the
     questions. Today only LO3 links to a task (T-LD1).
 24. **Readiness counts flagged tasks**, urgent ones included: done out of total, per category.
 
+## Documents, summary and help (Milestone 4)
+
+25. **"Located" is the first status option** on the Documents tab ("Have it and know where"). Keep that
+    option first if the wording changes.
+26. **No numbers in a location.** Six or more digits in a row, with or without spaces or dashes, is treated
+    as an ID, account or phone number. The text stays on screen with a reminder but is not kept.
+27. **The summary lists concerns only**: questions where at least one caregiver gave the concern answer.
+    A doctor's version covers Health, Memory, Daily living and Connection. A care manager's covers all six.
+28. **Questions to ask come from the plan**: the "Ask them" text of every flagged task in those categories,
+    without repeats, eight at most.
+29. **A resource is "for you"** when it covers one of the family's top three categories that is not steady,
+    plus caregiver support when a caregiver feels overwhelmed.
+
 ## What the owner can change without a build session
 
 Question wording, weights, urgency, pass, answer options and links. Task and document rows. Category names.
-Everything on the Labels and Wording tabs except the Key column.
+Everything on the Labels and Wording tabs except the Key column. Rows on the Resources tab.
 
 Changing a rule itself (a threshold, the tie-break order, which categories set the stage) needs three edits
 together: the Rules tab, `src/lib/rules/config.ts`, and `scripts/reference_scoring.py`. Then regenerate the
