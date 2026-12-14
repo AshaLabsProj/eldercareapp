@@ -48,6 +48,7 @@ The owner is not a coder. They manage the build by prompting and reviewing.
 - `scripts/sheet_to_json.py` rebuilds the JSON from the sheet. Run it whenever the sheet changes.
 - `scripts/reference_scoring.py` the answer key for the rules.
 - `tests/scenarios.json` example families and their expected results.
-- `src/lib/content/` loads and validates the content. `src/lib/rules/` is the rule engine.
+- `src/lib/content/` loads and validates the content. `src/lib/rules/` is the rule engine;
+  its settings in `config.ts` mirror the Rules tab and `scripts/reference_scoring.py`. Change all three together.
 - `supabase/migrations/` the database tables.
 - `docs/` the brief, build plan, data model, decisions, rule notes and source material.

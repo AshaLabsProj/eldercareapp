@@ -22,10 +22,10 @@ Left for the owner before Milestone 1: create a Supabase project and run
 - Answers stay hidden until everyone invited has submitted (R20). The lead can remove someone who will not answer.
 - The reveal shows answers side by side with the labels from R21 to R27, how often each person sees the loved
   one, and a conversation prompt on "Talk about it" and "Blind spot" rows.
-- The rule engine exists and passes all six scenarios.
+- The rule engine exists and passes every scenario in the answer key. (Done: seven scenarios.)
 
 Checks: two people on two phones complete it and neither can see the other's answers early. The reveal
-labels match what you would expect from the Rules tab. All six scenarios pass.
+labels match what you would expect from the Rules tab. Every scenario passes.
 
 ## Milestone 2: the plan
 
@@ -39,7 +39,7 @@ labels match what you would expect from the Rules tab. All six scenarios pass.
 - Readiness view: progress by category, worded as readiness, never as risk.
 - Ask the confidence question on day 1 and day 30 (R38).
 
-Checks: each of the six example families, entered by hand, shows the stage and top three in
+Checks: each example family in the answer key, entered by hand, shows the stage and top three in
 `tests/scenarios.json`. A solo caregiver on Gentle pace sees exactly one open task.
 
 ## Milestone 3: text nudges

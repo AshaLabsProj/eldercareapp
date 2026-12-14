@@ -19,5 +19,20 @@ The Rules tab is written for people. Where it leaves room, the build follows the
 11. **Caregiver capacity** is scored for its level but is not one of the six ranked categories. It appears
     as a fourth item when CC3 is Yes (R14).
 
+12. **Any two different clear answers are a disagreement.** "Yes" against "No" is the usual case, but
+    "Yes" against "Doesn't drive" on the driving question is also labelled Talk about it.
+13. **A recent event counts from anyone.** The stage is In a crisis if SU3 is Yes in the family's setup
+    or in any caregiver's own answers.
+14. **Categories are identified by ID prefix** (HM, MT, DL, LD, MB, CM, CC), not by display name, so a
+    category can be reworded in the sheet without touching the engine.
+
+## What the owner can change without a build session
+
+Question wording, weights, urgency, pass, answer options and links. Task and document rows. Category names.
+
+Changing a rule itself (a threshold, the tie-break order, which categories set the stage) needs three edits
+together: the Rules tab, `src/lib/rules/config.ts`, and `scripts/reference_scoring.py`. Then regenerate the
+answer key with `python3 scripts/reference_scoring.py --write` and run `npm test`.
+
 Not in the answer key yet, so write tests as you build them: follow-up questions (R03), crisis mode content
 (R18), pace (R28 to R30), tailoring (R32 to R35), nudges (R39).
