@@ -1,0 +1,254 @@
+[
+  {
+    "document": "Health care proxy",
+    "why_it_matters": "Names who decides about care if they cannot",
+    "category": "Legal and documents",
+    "crisis_kit": "Yes",
+    "status_options": [
+      "Have it and know where",
+      "Have it, not sure where",
+      "Don't have it",
+      "Not sure"
+    ],
+    "who_helps": "Elder law attorney or state form",
+    "related_task": "T-LD1"
+  },
+  {
+    "document": "HIPAA authorization",
+    "why_it_matters": "Lets doctors talk with a named family member",
+    "category": "Health and medications",
+    "crisis_kit": "Yes",
+    "status_options": [
+      "Have it and know where",
+      "Have it, not sure where",
+      "Don't have it",
+      "Not sure"
+    ],
+    "who_helps": "Doctor's office",
+    "related_task": "T-HM3"
+  },
+  {
+    "document": "Medication list",
+    "why_it_matters": "The first thing any doctor or hospital asks for",
+    "category": "Health and medications",
+    "crisis_kit": "Yes",
+    "status_options": [
+      "Have it and know where",
+      "Have it, not sure where",
+      "Don't have it",
+      "Not sure"
+    ],
+    "who_helps": "Pharmacist",
+    "related_task": "T-HM2"
+  },
+  {
+    "document": "Medicare and insurance cards",
+    "why_it_matters": "Needed at every appointment and admission",
+    "category": "Money and benefits",
+    "crisis_kit": "Yes",
+    "status_options": [
+      "Have it and know where",
+      "Have it, not sure where",
+      "Don't have it",
+      "Not sure"
+    ],
+    "who_helps": "SHIP counselor",
+    "related_task": "T-MB2"
+  },
+  {
+    "document": "Emergency contact list",
+    "why_it_matters": "Doctors, pharmacy, neighbors and family in one place",
+    "category": "Daily living and home safety",
+    "crisis_kit": "Yes",
+    "status_options": [
+      "Have it and know where",
+      "Have it, not sure where",
+      "Don't have it",
+      "Not sure"
+    ],
+    "who_helps": "You and your loved one",
+    "related_task": "T-DL6"
+  },
+  {
+    "document": "Advance directive or living will",
+    "why_it_matters": "Their written wishes for care",
+    "category": "Legal and documents",
+    "crisis_kit": "Yes",
+    "status_options": [
+      "Have it and know where",
+      "Have it, not sure where",
+      "Don't have it",
+      "Not sure"
+    ],
+    "who_helps": "Doctor and attorney",
+    "related_task": "T-LD3"
+  },
+  {
+    "document": "Durable power of attorney",
+    "why_it_matters": "Names who handles money and legal matters if they cannot",
+    "category": "Legal and documents",
+    "crisis_kit": "No",
+    "status_options": [
+      "Have it and know where",
+      "Have it, not sure where",
+      "Don't have it",
+      "Not sure"
+    ],
+    "who_helps": "Elder law attorney",
+    "related_task": "T-LD2"
+  },
+  {
+    "document": "Will",
+    "why_it_matters": "Says what happens to what they own",
+    "category": "Legal and documents",
+    "crisis_kit": "No",
+    "status_options": [
+      "Have it and know where",
+      "Have it, not sure where",
+      "Don't have it",
+      "Not sure"
+    ],
+    "who_helps": "Elder law attorney",
+    "related_task": "T-LD4"
+  },
+  {
+    "document": "Trust documents, if any",
+    "why_it_matters": "Can keep assets out of probate",
+    "category": "Legal and documents",
+    "crisis_kit": "No",
+    "status_options": [
+      "Have it and know where",
+      "Have it, not sure where",
+      "Don't have it",
+      "Not sure"
+    ],
+    "who_helps": "Elder law attorney",
+    "related_task": "T-LD4"
+  },
+  {
+    "document": "List of accounts, income and regular bills",
+    "why_it_matters": "Lets someone keep things running",
+    "category": "Money and benefits",
+    "crisis_kit": "No",
+    "status_options": [
+      "Have it and know where",
+      "Have it, not sure where",
+      "Don't have it",
+      "Not sure"
+    ],
+    "who_helps": "Their bank",
+    "related_task": "T-MB1"
+  },
+  {
+    "document": "Beneficiary forms",
+    "why_it_matters": "Usually override a will",
+    "category": "Legal and documents",
+    "crisis_kit": "No",
+    "status_options": [
+      "Have it and know where",
+      "Have it, not sure where",
+      "Don't have it",
+      "Not sure"
+    ],
+    "who_helps": "Each bank, insurer or plan",
+    "related_task": "T-LD6"
+  },
+  {
+    "document": "Long-term care or life insurance policies",
+    "why_it_matters": "May help pay for care",
+    "category": "Money and benefits",
+    "crisis_kit": "No",
+    "status_options": [
+      "Have it and know where",
+      "Have it, not sure where",
+      "Don't have it",
+      "Not sure"
+    ],
+    "who_helps": "Insurer or attorney",
+    "related_task": "T-MB5"
+  },
+  {
+    "document": "Deeds, titles, mortgage or lease",
+    "why_it_matters": "Proves what they own or owe",
+    "category": "Legal and documents",
+    "crisis_kit": "No",
+    "status_options": [
+      "Have it and know where",
+      "Have it, not sure where",
+      "Don't have it",
+      "Not sure"
+    ],
+    "who_helps": "You and your loved one",
+    "related_task": "T-LD5"
+  },
+  {
+    "document": "Safe deposit box location and key",
+    "why_it_matters": "Often where the originals are",
+    "category": "Legal and documents",
+    "crisis_kit": "No",
+    "status_options": [
+      "Have it and know where",
+      "Have it, not sure where",
+      "Don't have it",
+      "Not sure"
+    ],
+    "who_helps": "Their bank",
+    "related_task": "T-LD5"
+  },
+  {
+    "document": "Birth, marriage and military discharge papers",
+    "why_it_matters": "Needed for benefits and survivor claims",
+    "category": "Legal and documents",
+    "crisis_kit": "No",
+    "status_options": [
+      "Have it and know where",
+      "Have it, not sure where",
+      "Don't have it",
+      "Not sure"
+    ],
+    "who_helps": "You and your loved one",
+    "related_task": "T-LD5"
+  },
+  {
+    "document": "Social Security and tax records",
+    "why_it_matters": "Record where they are kept, never the numbers",
+    "category": "Money and benefits",
+    "crisis_kit": "No",
+    "status_options": [
+      "Have it and know where",
+      "Have it, not sure where",
+      "Don't have it",
+      "Not sure"
+    ],
+    "who_helps": "You and your loved one",
+    "related_task": "T-LD5"
+  },
+  {
+    "document": "Online account access plan",
+    "why_it_matters": "Record where passwords are kept, never the passwords",
+    "category": "Money and benefits",
+    "crisis_kit": "No",
+    "status_options": [
+      "Have it and know where",
+      "Have it, not sure where",
+      "Don't have it",
+      "Not sure"
+    ],
+    "who_helps": "You and your loved one",
+    "related_task": "T-LD5"
+  },
+  {
+    "document": "Funeral or burial wishes and any prepaid plan",
+    "why_it_matters": "Spares the family from guessing at a hard time",
+    "category": "Legal and documents",
+    "crisis_kit": "No",
+    "status_options": [
+      "Have it and know where",
+      "Have it, not sure where",
+      "Don't have it",
+      "Not sure"
+    ],
+    "who_helps": "You and your loved one",
+    "related_task": "T-LD3"
+  }
+]

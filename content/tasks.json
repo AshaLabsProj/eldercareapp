@@ -1,0 +1,847 @@
+[
+  {
+    "id": "T-HM1",
+    "category": "Health and medications",
+    "do_this": "Book the yearly Medicare wellness visit, and go with them or get the notes",
+    "when_shown": "Proactive",
+    "crisis_kit": "No",
+    "time": "15 min to book, 1 hr visit",
+    "cost": "Free",
+    "who_confirms": "Primary care doctor",
+    "ask_them": "What should we be watching for at this age, and when should we come back?",
+    "with_loved_one": "\"Would you like me to come in with you, or wait outside?\"",
+    "triggered_by": [
+      "HM2"
+    ],
+    "step": 1,
+    "document": "Medicare and insurance cards",
+    "where_to_go": "Medicare.gov",
+    "link": "https://www.medicare.gov"
+  },
+  {
+    "id": "T-HM2",
+    "category": "Health and medications",
+    "do_this": "Make one medication list: every medicine, dose and prescriber, including over-the-counter and supplements",
+    "when_shown": "Proactive",
+    "crisis_kit": "Yes",
+    "time": "30 min",
+    "cost": "Free",
+    "who_confirms": "Pharmacist or doctor",
+    "ask_them": "Are any of these risky together, or no longer needed?",
+    "with_loved_one": "\"Can we go through your medicines together? You tell me what each one is for.\"",
+    "triggered_by": [
+      "HM1",
+      "HM3"
+    ],
+    "step": 2,
+    "document": "Medication list",
+    "where_to_go": "National Institute on Aging; Caregiver Action Network",
+    "link": "https://www.nia.nih.gov"
+  },
+  {
+    "id": "T-HM3",
+    "category": "Health and medications",
+    "do_this": "Ask the doctor's office for the release form that lets them talk with a family member",
+    "when_shown": "Proactive",
+    "crisis_kit": "Yes",
+    "time": "15 min",
+    "cost": "Free",
+    "who_confirms": "Doctor's office",
+    "ask_them": "Which form do you need so I can get updates and ask questions?",
+    "with_loved_one": "\"Who would you like your doctors to be able to talk to?\"",
+    "triggered_by": [
+      "HM7",
+      "LD6"
+    ],
+    "step": 3,
+    "document": "HIPAA authorization",
+    "where_to_go": "Caregiver Action Network",
+    "link": "https://www.caregiveraction.org"
+  },
+  {
+    "id": "T-HM4",
+    "category": "Health and medications",
+    "do_this": "After a hospital or ER visit: get the discharge instructions and book the follow-up appointment",
+    "when_shown": "Reactive",
+    "crisis_kit": "Yes",
+    "time": "30 min",
+    "cost": "Free",
+    "who_confirms": "Hospital discharge planner or case manager",
+    "ask_them": "What should we watch for at home, and who do we call? Has home health been ordered?",
+    "with_loved_one": "\"What did they tell you? What felt unclear?\"",
+    "triggered_by": [
+      "HM4",
+      "SU3",
+      "R18"
+    ],
+    "step": 4,
+    "document": "Discharge papers",
+    "where_to_go": "Medicare.gov",
+    "link": "https://www.medicare.gov"
+  },
+  {
+    "id": "T-HM5",
+    "category": "Health and medications",
+    "do_this": "Tell the doctor about weight loss or eating less",
+    "when_shown": "Reactive",
+    "crisis_kit": "No",
+    "time": "15 min call",
+    "cost": "Varies",
+    "who_confirms": "Primary care doctor",
+    "ask_them": "Could a medicine, teeth, mood or swallowing be behind this?",
+    "with_loved_one": "\"What sounds good to eat lately? Has cooking got harder?\"",
+    "triggered_by": [
+      "HM5"
+    ],
+    "step": 5,
+    "document": "",
+    "where_to_go": "National Institute on Aging",
+    "link": "https://www.nia.nih.gov"
+  },
+  {
+    "id": "T-HM6",
+    "category": "Health and medications",
+    "do_this": "Book a hearing check and an eye check",
+    "when_shown": "Proactive",
+    "crisis_kit": "No",
+    "time": "15 min to book",
+    "cost": "Varies",
+    "who_confirms": "Audiologist and eye doctor",
+    "ask_them": "What does their plan cover for hearing and vision?",
+    "with_loved_one": "\"Is it harder to follow conversations or read lately?\"",
+    "triggered_by": [
+      "HM6"
+    ],
+    "step": 6,
+    "document": "Medicare and insurance cards",
+    "where_to_go": "National Institute on Aging; SHIP for coverage questions",
+    "link": "https://www.nia.nih.gov"
+  },
+  {
+    "id": "T-MT1",
+    "category": "Memory and thinking",
+    "do_this": "Write down what you have seen: what happened, when and how often. Three examples are enough",
+    "when_shown": "Reactive",
+    "crisis_kit": "No",
+    "time": "20 min",
+    "cost": "Free",
+    "who_confirms": "Primary care doctor (you bring the notes)",
+    "ask_them": "",
+    "with_loved_one": "\"I've noticed a few things lately. Have you noticed them too?\"",
+    "triggered_by": [
+      "MT1",
+      "MT2",
+      "MT3",
+      "MT4",
+      "MT5"
+    ],
+    "step": 1,
+    "document": "Notes for the doctor",
+    "where_to_go": "Alzheimer's Association",
+    "link": "https://www.alz.org"
+  },
+  {
+    "id": "T-MT2",
+    "category": "Memory and thinking",
+    "do_this": "Ask the doctor for a memory check. The yearly wellness visit includes one",
+    "when_shown": "Reactive",
+    "crisis_kit": "No",
+    "time": "15 min to book",
+    "cost": "Free",
+    "who_confirms": "Primary care doctor, who may refer to a specialist",
+    "ask_them": "Could something treatable be behind this, such as a medicine, low B12, thyroid, sleep or mood?",
+    "with_loved_one": "\"Would you be willing to mention it at your check-up? I can come with you.\"",
+    "triggered_by": [
+      "MT1",
+      "MT2",
+      "MT3",
+      "MT7"
+    ],
+    "step": 2,
+    "document": "Notes for the doctor",
+    "where_to_go": "National Institute on Aging; Medicare.gov",
+    "link": "https://www.nia.nih.gov"
+  },
+  {
+    "id": "T-MT3",
+    "category": "Memory and thinking",
+    "do_this": "Call the Alzheimer's Association helpline to talk through what you are seeing",
+    "when_shown": "Reactive",
+    "crisis_kit": "No",
+    "time": "30 min",
+    "cost": "Free",
+    "who_confirms": "Alzheimer's Association helpline, 800-272-3900, open 24/7",
+    "ask_them": "What should our next step be, and what support exists near them?",
+    "with_loved_one": "",
+    "triggered_by": [
+      "MT5"
+    ],
+    "step": 3,
+    "document": "",
+    "where_to_go": "Alzheimer's Association",
+    "link": "https://www.alz.org"
+  },
+  {
+    "id": "T-MT4",
+    "category": "Memory and thinking",
+    "do_this": "If there is a diagnosis: make a care plan with the doctor and the family",
+    "when_shown": "Reactive",
+    "crisis_kit": "No",
+    "time": "1 to 2 hrs",
+    "cost": "Varies",
+    "who_confirms": "Doctor or Aging Life Care manager",
+    "ask_them": "Where are we now, and what should we plan for in the next year?",
+    "with_loved_one": "\"What do you want us to know while you can tell us yourself?\"",
+    "triggered_by": [
+      "R33"
+    ],
+    "step": 4,
+    "document": "Care plan",
+    "where_to_go": "Alzheimer's Association; Aging Life Care Association",
+    "link": "https://www.alz.org"
+  },
+  {
+    "id": "T-MT5",
+    "category": "Memory and thinking",
+    "do_this": "Today: they have been lost and unable to get home. Call the helpline and tell the doctor",
+    "when_shown": "Today",
+    "crisis_kit": "No",
+    "time": "30 min",
+    "cost": "Free",
+    "who_confirms": "Alzheimer's Association helpline, 800-272-3900, and the primary care doctor",
+    "ask_them": "They got lost on this date. What should we do now to keep them safe?",
+    "with_loved_one": "Stay calm and don't quiz them. \"I was worried. Let's work out together how to keep you safe.\"",
+    "triggered_by": [
+      "MT6"
+    ],
+    "step": 5,
+    "document": "",
+    "where_to_go": "Alzheimer's Association",
+    "link": "https://www.alz.org"
+  },
+  {
+    "id": "T-DL1",
+    "category": "Daily living and home safety",
+    "do_this": "Tell the doctor about any fall or unsteadiness, even without injury",
+    "when_shown": "Reactive",
+    "crisis_kit": "No",
+    "time": "15 min call",
+    "cost": "Varies",
+    "who_confirms": "Primary care doctor, who may refer to a physical therapist",
+    "ask_them": "Can you review their medicines and balance? Should they see a physical therapist?",
+    "with_loved_one": "\"Have you had any falls or near-falls you didn't mention? No judgment.\"",
+    "triggered_by": [
+      "DL1"
+    ],
+    "step": 1,
+    "document": "",
+    "where_to_go": "National Council on Aging",
+    "link": "https://www.ncoa.org"
+  },
+  {
+    "id": "T-DL2",
+    "category": "Daily living and home safety",
+    "do_this": "Walk through the home together and fix the easy things: lighting, loose rugs, clutter, rails",
+    "when_shown": "Proactive",
+    "crisis_kit": "No",
+    "time": "1 hr",
+    "cost": "Low",
+    "who_confirms": "Occupational therapist if the doctor refers, or the Area Agency on Aging",
+    "ask_them": "Is a home safety assessment available for them?",
+    "with_loved_one": "\"Where in the house do you feel least steady?\"",
+    "triggered_by": [
+      "DL1",
+      "DL5"
+    ],
+    "step": 2,
+    "document": "",
+    "where_to_go": "National Institute on Aging; Eldercare Locator",
+    "link": "https://www.nia.nih.gov"
+  },
+  {
+    "id": "T-DL3",
+    "category": "Daily living and home safety",
+    "do_this": "Find out what in-home help exists near them",
+    "when_shown": "Reactive",
+    "crisis_kit": "No",
+    "time": "30 min call",
+    "cost": "Free",
+    "who_confirms": "Area Agency on Aging, through the Eldercare Locator at 800-677-1116",
+    "ask_them": "What services do they qualify for, and which are free or low cost?",
+    "with_loved_one": "\"What kind of help would feel OK to you, and what wouldn't?\"",
+    "triggered_by": [
+      "DL2",
+      "DL3"
+    ],
+    "step": 3,
+    "document": "",
+    "where_to_go": "Eldercare Locator",
+    "link": "https://eldercare.acl.gov/home"
+  },
+  {
+    "id": "T-DL4",
+    "category": "Daily living and home safety",
+    "do_this": "If a doctor has ordered home health care, compare agencies",
+    "when_shown": "Reactive",
+    "crisis_kit": "No",
+    "time": "30 min",
+    "cost": "Free",
+    "who_confirms": "The ordering doctor, with Medicare Care Compare for quality ratings",
+    "ask_them": "Which agencies do you refer to, and why?",
+    "with_loved_one": "\"Would you like the same person each visit? Mornings or afternoons?\"",
+    "triggered_by": [
+      "DL2",
+      "HM4"
+    ],
+    "step": 4,
+    "document": "Doctor's order",
+    "where_to_go": "Medicare Care Compare",
+    "link": "https://www.medicare.gov/care-compare/"
+  },
+  {
+    "id": "T-DL5",
+    "category": "Daily living and home safety",
+    "do_this": "Set up meals if cooking or shopping has slipped",
+    "when_shown": "Reactive",
+    "crisis_kit": "No",
+    "time": "20 min",
+    "cost": "Low",
+    "who_confirms": "Local Meals on Wheels program",
+    "ask_them": "Is there a wait list, and is there a group meal site nearby?",
+    "with_loved_one": "\"Would you rather have meals delivered, or eat with others?\"",
+    "triggered_by": [
+      "HM5",
+      "DL3",
+      "CM5"
+    ],
+    "step": 5,
+    "document": "",
+    "where_to_go": "Meals on Wheels America",
+    "link": "https://www.mealsonwheelsamerica.org"
+  },
+  {
+    "id": "T-DL6",
+    "category": "Daily living and home safety",
+    "do_this": "Make an emergency plan: contact list on the fridge, a key with a neighbor, a way to call for help",
+    "when_shown": "Proactive",
+    "crisis_kit": "Yes",
+    "time": "45 min",
+    "cost": "Low",
+    "who_confirms": "You and your loved one",
+    "ask_them": "",
+    "with_loved_one": "\"If you fell and couldn't get up, what would you do?\"",
+    "triggered_by": [
+      "DL6"
+    ],
+    "step": 6,
+    "document": "Emergency contact list",
+    "where_to_go": "National Institute on Aging",
+    "link": "https://www.nia.nih.gov"
+  },
+  {
+    "id": "T-DL7",
+    "category": "Daily living and home safety",
+    "do_this": "Line up rides to appointments, groceries and activities",
+    "when_shown": "Reactive",
+    "crisis_kit": "No",
+    "time": "30 min",
+    "cost": "Free",
+    "who_confirms": "Area Agency on Aging, through the Eldercare Locator at 800-677-1116",
+    "ask_them": "Which transportation programs serve their address?",
+    "with_loved_one": "\"Where do you most want to be able to go?\"",
+    "triggered_by": [
+      "DL7"
+    ],
+    "step": 7,
+    "document": "",
+    "where_to_go": "Eldercare Locator",
+    "link": "https://eldercare.acl.gov/home"
+  },
+  {
+    "id": "T-DL8",
+    "category": "Daily living and home safety",
+    "do_this": "This week: ride along once, then raise driving with the doctor. Line up rides before any change",
+    "when_shown": "This week",
+    "crisis_kit": "No",
+    "time": "1 hr",
+    "cost": "Free",
+    "who_confirms": "Primary care doctor, who can refer for a driving evaluation",
+    "ask_them": "Should they have a driving evaluation?",
+    "with_loved_one": "\"How does driving feel lately? Are there routes you avoid?\"",
+    "triggered_by": [
+      "DL4"
+    ],
+    "step": 8,
+    "document": "",
+    "where_to_go": "National Institute on Aging; AARP",
+    "link": "https://www.aarp.org/caregiving/"
+  },
+  {
+    "id": "T-MB1",
+    "category": "Money and benefits",
+    "do_this": "Sit down together and list the regular bills and how each one is paid",
+    "when_shown": "Proactive",
+    "crisis_kit": "No",
+    "time": "1 hr",
+    "cost": "Free",
+    "who_confirms": "Their bank, for adding a trusted contact",
+    "ask_them": "Can we add a trusted contact to the account?",
+    "with_loved_one": "\"Would it help if I looked over the bills with you once a month?\"",
+    "triggered_by": [
+      "MT4",
+      "MB1",
+      "MB2"
+    ],
+    "step": 1,
+    "document": "List of accounts, income and regular bills",
+    "where_to_go": "AARP",
+    "link": "https://www.aarp.org/caregiving/"
+  },
+  {
+    "id": "T-MB2",
+    "category": "Money and benefits",
+    "do_this": "Gather their insurance cards and write down what coverage they have",
+    "when_shown": "Proactive",
+    "crisis_kit": "Yes",
+    "time": "20 min",
+    "cost": "Free",
+    "who_confirms": "SHIP counselor",
+    "ask_them": "",
+    "with_loved_one": "\"Can I take a photo of your cards so I have them in an emergency?\"",
+    "triggered_by": [
+      "MB3"
+    ],
+    "step": 2,
+    "document": "Medicare and insurance cards",
+    "where_to_go": "Medicare.gov",
+    "link": "https://www.medicare.gov"
+  },
+  {
+    "id": "T-MB3",
+    "category": "Money and benefits",
+    "do_this": "Book a free Medicare counseling session",
+    "when_shown": "Proactive",
+    "crisis_kit": "No",
+    "time": "1 hr",
+    "cost": "Free",
+    "who_confirms": "SHIP counselor, who does not sell insurance",
+    "ask_them": "Is this still the right plan for their medicines and doctors?",
+    "with_loved_one": "\"Have any bills or costs surprised you this year?\"",
+    "triggered_by": [
+      "MB3"
+    ],
+    "step": 3,
+    "document": "Medicare and insurance cards",
+    "where_to_go": "SHIP",
+    "link": "https://www.shiphelp.org"
+  },
+  {
+    "id": "T-MB4",
+    "category": "Money and benefits",
+    "do_this": "Run a benefits check for help with prescriptions, food, utilities and taxes",
+    "when_shown": "Proactive",
+    "crisis_kit": "No",
+    "time": "30 min",
+    "cost": "Free",
+    "who_confirms": "BenefitsCheckUp, then the Area Agency on Aging",
+    "ask_them": "Which of these can you help us apply for?",
+    "with_loved_one": "\"Shall we check whether you qualify for programs you've paid into?\"",
+    "triggered_by": [
+      "MB4"
+    ],
+    "step": 4,
+    "document": "",
+    "where_to_go": "NCOA BenefitsCheckUp",
+    "link": "https://benefitscheckup.org"
+  },
+  {
+    "id": "T-MB5",
+    "category": "Money and benefits",
+    "do_this": "Talk through how more care would be paid for",
+    "when_shown": "Proactive",
+    "crisis_kit": "No",
+    "time": "1 hr",
+    "cost": "Free",
+    "who_confirms": "Elder law attorney or SHIP counselor",
+    "ask_them": "What do Medicare, Medicaid and long-term care insurance each cover?",
+    "with_loved_one": "\"If you needed more help one day, where would you want it to happen?\"",
+    "triggered_by": [
+      "MB6"
+    ],
+    "step": 5,
+    "document": "Long-term care or life insurance policies",
+    "where_to_go": "National Academy of Elder Law Attorneys; Medicare.gov",
+    "link": "https://www.naela.org"
+  },
+  {
+    "id": "T-MB6",
+    "category": "Money and benefits",
+    "do_this": "Today: possible scam or financial exploitation. Call the bank, then Adult Protective Services",
+    "when_shown": "Today",
+    "crisis_kit": "No",
+    "time": "1 hr",
+    "cost": "Free",
+    "who_confirms": "The bank's fraud team and Adult Protective Services. Find the local office through the Eldercare Locator at 800-677-1116",
+    "ask_them": "Can you flag the account and review recent activity?",
+    "with_loved_one": "Without blame: \"Scammers are professionals. Can we look at this together?\"",
+    "triggered_by": [
+      "MB5"
+    ],
+    "step": 6,
+    "document": "",
+    "where_to_go": "National Center on Elder Abuse; Eldercare Locator",
+    "link": "https://ncea.acl.gov/home"
+  },
+  {
+    "id": "T-LD1",
+    "category": "Legal and documents",
+    "do_this": "Name a health care decision-maker (health care proxy)",
+    "when_shown": "Proactive",
+    "crisis_kit": "Yes",
+    "time": "1 hr",
+    "cost": "Free",
+    "who_confirms": "Elder law attorney, or the state form with witnesses",
+    "ask_them": "Is our state's standard form enough for our situation?",
+    "with_loved_one": "\"Who would you trust to speak for you if you couldn't?\"",
+    "triggered_by": [
+      "LD1",
+      "LO3",
+      "R12",
+      "R13",
+      "R35"
+    ],
+    "step": 1,
+    "document": "Health care proxy",
+    "where_to_go": "The Conversation Project; National Academy of Elder Law Attorneys",
+    "link": "https://theconversationproject.org"
+  },
+  {
+    "id": "T-LD2",
+    "category": "Legal and documents",
+    "do_this": "Set up a durable power of attorney for money and legal matters",
+    "when_shown": "Proactive",
+    "crisis_kit": "No",
+    "time": "1 to 2 hrs plus an attorney visit",
+    "cost": "Medium",
+    "who_confirms": "Elder law attorney",
+    "ask_them": "What should the document allow, and when does it take effect?",
+    "with_loved_one": "\"If you were in hospital for a month, who should pay your bills?\"",
+    "triggered_by": [
+      "LD2",
+      "R12",
+      "R13"
+    ],
+    "step": 2,
+    "document": "Durable power of attorney",
+    "where_to_go": "National Academy of Elder Law Attorneys",
+    "link": "https://www.naela.org"
+  },
+  {
+    "id": "T-LD3",
+    "category": "Legal and documents",
+    "do_this": "Have the conversation about care wishes, then write them down",
+    "when_shown": "Proactive",
+    "crisis_kit": "Yes",
+    "time": "1 hr",
+    "cost": "Free",
+    "who_confirms": "Doctor for medical orders, attorney for the advance directive form",
+    "ask_them": "How do we make sure these wishes are in the medical record?",
+    "with_loved_one": "\"What does a good day look like for you? What would you not want?\"",
+    "triggered_by": [
+      "LD3"
+    ],
+    "step": 3,
+    "document": "Advance directive or living will",
+    "where_to_go": "The Conversation Project",
+    "link": "https://theconversationproject.org"
+  },
+  {
+    "id": "T-LD4",
+    "category": "Legal and documents",
+    "do_this": "Find an elder law attorney to create or review the will and estate plan",
+    "when_shown": "Proactive",
+    "crisis_kit": "No",
+    "time": "2 to 3 hrs over a few weeks",
+    "cost": "High",
+    "who_confirms": "Elder law attorney",
+    "ask_them": "Do you charge a flat fee or hourly? As things stand, what would go through probate?",
+    "with_loved_one": "\"Is your will still what you want? Has anything changed since you wrote it?\"",
+    "triggered_by": [
+      "LD4"
+    ],
+    "step": 4,
+    "document": "Will",
+    "where_to_go": "National Academy of Elder Law Attorneys",
+    "link": "https://www.naela.org"
+  },
+  {
+    "id": "T-LD5",
+    "category": "Legal and documents",
+    "do_this": "Walk through where the documents are kept. Record the location, never the contents",
+    "when_shown": "Proactive",
+    "crisis_kit": "No",
+    "time": "1 hr",
+    "cost": "Free",
+    "who_confirms": "You and your loved one",
+    "ask_them": "",
+    "with_loved_one": "\"If I needed to find your papers in a hurry, where would I look?\"",
+    "triggered_by": [
+      "LD5"
+    ],
+    "step": 5,
+    "document": "Everything on the Documents tab",
+    "where_to_go": "AARP",
+    "link": "https://www.aarp.org/caregiving/"
+  },
+  {
+    "id": "T-LD6",
+    "category": "Legal and documents",
+    "do_this": "Check the beneficiaries on accounts, insurance and retirement plans",
+    "when_shown": "Proactive",
+    "crisis_kit": "No",
+    "time": "1 hr",
+    "cost": "Free",
+    "who_confirms": "Each bank, insurer or plan, and the attorney",
+    "ask_them": "Who is listed as beneficiary today?",
+    "with_loved_one": "\"Is everyone you'd want named still the right person?\"",
+    "triggered_by": [
+      "LD7"
+    ],
+    "step": 6,
+    "document": "Beneficiary forms",
+    "where_to_go": "National Academy of Elder Law Attorneys",
+    "link": "https://www.naela.org"
+  },
+  {
+    "id": "T-CM1",
+    "category": "Connection and mood",
+    "do_this": "Set one regular weekly contact: a call, a visit or a ride to something they enjoy",
+    "when_shown": "Proactive",
+    "crisis_kit": "No",
+    "time": "15 min",
+    "cost": "Free",
+    "who_confirms": "You and your loved one",
+    "ask_them": "",
+    "with_loved_one": "\"Who do you miss seeing? What would you like to get back to?\"",
+    "triggered_by": [
+      "CM1",
+      "CM5"
+    ],
+    "step": 1,
+    "document": "",
+    "where_to_go": "Eldercare Locator, for senior centers and programs",
+    "link": "https://eldercare.acl.gov/home"
+  },
+  {
+    "id": "T-CM2",
+    "category": "Connection and mood",
+    "do_this": "Find out what is behind stopping an activity: rides, hearing, energy, mood or cost",
+    "when_shown": "Reactive",
+    "crisis_kit": "No",
+    "time": "20 min",
+    "cost": "Free",
+    "who_confirms": "Primary care doctor, if health or mood is the reason",
+    "ask_them": "",
+    "with_loved_one": "\"I noticed you haven't been going lately. What changed?\"",
+    "triggered_by": [
+      "CM2"
+    ],
+    "step": 2,
+    "document": "",
+    "where_to_go": "National Institute on Aging",
+    "link": "https://www.nia.nih.gov"
+  },
+  {
+    "id": "T-CM3",
+    "category": "Connection and mood",
+    "do_this": "Mention low mood to the doctor. It is treatable",
+    "when_shown": "Reactive",
+    "crisis_kit": "No",
+    "time": "15 min call",
+    "cost": "Varies",
+    "who_confirms": "Primary care doctor",
+    "ask_them": "Could this be depression, a medicine side effect or something else?",
+    "with_loved_one": "\"You've seemed a bit down. How have you been feeling?\"",
+    "triggered_by": [
+      "CM3"
+    ],
+    "step": 3,
+    "document": "",
+    "where_to_go": "National Institute on Aging",
+    "link": "https://www.nia.nih.gov"
+  },
+  {
+    "id": "T-CM4",
+    "category": "Connection and mood",
+    "do_this": "After a loss: agree a check-in rhythm and look for a local grief group",
+    "when_shown": "Reactive",
+    "crisis_kit": "No",
+    "time": "30 min",
+    "cost": "Free",
+    "who_confirms": "Area Agency on Aging, through the Eldercare Locator",
+    "ask_them": "Are there grief support groups near them?",
+    "with_loved_one": "\"How are the evenings? When is it hardest?\"",
+    "triggered_by": [
+      "CM4"
+    ],
+    "step": 4,
+    "document": "",
+    "where_to_go": "Eldercare Locator",
+    "link": "https://eldercare.acl.gov/home"
+  },
+  {
+    "id": "T-CM5",
+    "category": "Connection and mood",
+    "do_this": "Today: signs of mistreatment or neglect. Call Adult Protective Services, or 911 if they are in danger now",
+    "when_shown": "Today",
+    "crisis_kit": "No",
+    "time": "30 min",
+    "cost": "Free",
+    "who_confirms": "Adult Protective Services. Find the local office through the Eldercare Locator at 800-677-1116",
+    "ask_them": "What happens after I report, and what do you need from me?",
+    "with_loved_one": "Speak privately. \"Is anyone making you feel unsafe or uncomfortable?\"",
+    "triggered_by": [
+      "CM6"
+    ],
+    "step": 5,
+    "document": "",
+    "where_to_go": "National Center on Elder Abuse; Eldercare Locator",
+    "link": "https://ncea.acl.gov/home"
+  },
+  {
+    "id": "T-CC1",
+    "category": "Caregiver capacity",
+    "do_this": "Line up respite: someone to cover a day or a week",
+    "when_shown": "Proactive",
+    "crisis_kit": "No",
+    "time": "45 min",
+    "cost": "Free",
+    "who_confirms": "ARCH respite locator or the Area Agency on Aging",
+    "ask_them": "What respite options and funding exist in their county?",
+    "with_loved_one": "\"If I needed a few days away, who would you be comfortable with?\"",
+    "triggered_by": [
+      "CC1",
+      "CC2"
+    ],
+    "step": 1,
+    "document": "",
+    "where_to_go": "ARCH National Respite Network",
+    "link": "https://archrespite.org"
+  },
+  {
+    "id": "T-CC2",
+    "category": "Caregiver capacity",
+    "do_this": "Talk to someone who supports caregivers: a help desk or a support group",
+    "when_shown": "Reactive",
+    "crisis_kit": "No",
+    "time": "30 min",
+    "cost": "Free",
+    "who_confirms": "Caregiver Action Network help desk, 855-227-3640, or Family Caregiver Alliance",
+    "ask_them": "Here is my situation. What would you do first?",
+    "with_loved_one": "",
+    "triggered_by": [
+      "CC3",
+      "R14"
+    ],
+    "step": 2,
+    "document": "",
+    "where_to_go": "Caregiver Action Network; Family Caregiver Alliance",
+    "link": "https://www.caregiveraction.org"
+  },
+  {
+    "id": "T-CC3",
+    "category": "Caregiver capacity",
+    "do_this": "Check your options at work: leave, flexible hours, employee assistance",
+    "when_shown": "Reactive",
+    "crisis_kit": "No",
+    "time": "30 min",
+    "cost": "Free",
+    "who_confirms": "Your HR team or manager",
+    "ask_them": "What leave or flexibility applies to caring for a parent?",
+    "with_loved_one": "",
+    "triggered_by": [
+      "CC4"
+    ],
+    "step": 3,
+    "document": "",
+    "where_to_go": "Family Caregiver Alliance; AARP",
+    "link": "https://www.caregiver.org"
+  },
+  {
+    "id": "T-CC4",
+    "category": "Caregiver capacity",
+    "do_this": "Long distance: name a local point person, and consider a care manager",
+    "when_shown": "Reactive",
+    "crisis_kit": "No",
+    "time": "1 hr",
+    "cost": "High",
+    "who_confirms": "Aging Life Care manager (private pay)",
+    "ask_them": "What does an assessment include, and what does it cost?",
+    "with_loved_one": "\"Who nearby do you trust to check in on you?\"",
+    "triggered_by": [
+      "CC5"
+    ],
+    "step": 4,
+    "document": "",
+    "where_to_go": "Aging Life Care Association",
+    "link": "https://www.aginglifecare.org"
+  },
+  {
+    "id": "T-CC5",
+    "category": "Caregiver capacity",
+    "do_this": "Hold a 30-minute family call using the side-by-side view, and agree who owns which lane",
+    "when_shown": "Proactive",
+    "crisis_kit": "No",
+    "time": "30 min",
+    "cost": "Free",
+    "who_confirms": "The family, together",
+    "ask_them": "",
+    "with_loved_one": "\"We're working out how to share the help. What do you want a say in?\"",
+    "triggered_by": [
+      "CC6",
+      "R31"
+    ],
+    "step": 5,
+    "document": "",
+    "where_to_go": "Family Caregiver Alliance",
+    "link": "https://www.caregiver.org"
+  },
+  {
+    "id": "T-CC6",
+    "category": "Caregiver capacity",
+    "do_this": "Book your own check-up and protect one block of rest each week",
+    "when_shown": "Proactive",
+    "crisis_kit": "No",
+    "time": "15 min",
+    "cost": "Free",
+    "who_confirms": "Your own doctor",
+    "ask_them": "",
+    "with_loved_one": "",
+    "triggered_by": [
+      "CC7"
+    ],
+    "step": 6,
+    "document": "",
+    "where_to_go": "Family Caregiver Alliance",
+    "link": "https://www.caregiver.org"
+  },
+  {
+    "id": "T-WP1",
+    "category": "Whole plan",
+    "do_this": "Get an outside review: take the printed summary to a professional who looks at the whole picture",
+    "when_shown": "Proactive",
+    "crisis_kit": "No",
+    "time": "1 hr",
+    "cost": "Varies",
+    "who_confirms": "Area Agency on Aging (free), primary care doctor, or Aging Life Care manager (private pay)",
+    "ask_them": "Looking at this summary, what are we missing?",
+    "with_loved_one": "\"Would you come with me? It's your plan.\"",
+    "triggered_by": [
+      "R41"
+    ],
+    "step": 1,
+    "document": "Printed summary",
+    "where_to_go": "Eldercare Locator; Aging Life Care Association",
+    "link": "https://eldercare.acl.gov/home"
+  }
+]

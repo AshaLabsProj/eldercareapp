@@ -1,0 +1,289 @@
+[
+  {
+    "id": "R01",
+    "group": "Scoring",
+    "when": "Any person gives a question its concern answer",
+    "then": "Add that question's weight to its category score, once",
+    "why": "One clear observation is enough to act on"
+  },
+  {
+    "id": "R02",
+    "group": "Scoring",
+    "when": "An answer is \"Haven't seen\" or \"Not sure\"",
+    "then": "Score 0 and count it as a visibility gap for that person",
+    "why": "Not seeing is different from \"fine\""
+  },
+  {
+    "id": "R03",
+    "group": "Scoring",
+    "when": "A Core question in a category gets its concern answer, or it is the 3-month recheck",
+    "then": "Show that category's Follow-up questions",
+    "why": "Keeps the first pass near 10 minutes"
+  },
+  {
+    "id": "R04",
+    "group": "Level",
+    "when": "Category score is 0 or 1",
+    "then": "Level is Steady",
+    "why": ""
+  },
+  {
+    "id": "R05",
+    "group": "Level",
+    "when": "Category score is 2 to 4",
+    "then": "Level is Watch",
+    "why": ""
+  },
+  {
+    "id": "R06",
+    "group": "Level",
+    "when": "Category score is 5 or more, or any weight-3 question has its concern answer",
+    "then": "Level is Act",
+    "why": ""
+  },
+  {
+    "id": "R07",
+    "group": "Stage",
+    "when": "SU3 is Yes, or any Today task is triggered",
+    "then": "Stage is In a crisis",
+    "why": ""
+  },
+  {
+    "id": "R08",
+    "group": "Stage",
+    "when": "Not in a crisis, and Health, Memory, Daily living or Connection is at Act, or two of them are at Watch",
+    "then": "Stage is Things are changing",
+    "why": "Stage reflects how the person is doing, not how prepared the family is"
+  },
+  {
+    "id": "R09",
+    "group": "Stage",
+    "when": "Neither R07 nor R08 applies",
+    "then": "Stage is Getting ahead",
+    "why": ""
+  },
+  {
+    "id": "R10",
+    "group": "Priority",
+    "when": "A Today or This week task is triggered",
+    "then": "Show it above the plan with its phone number, Today before This week",
+    "why": "Calm, clear, and first"
+  },
+  {
+    "id": "R11",
+    "group": "Priority",
+    "when": "Always",
+    "then": "Rank categories Act, then Watch, then Steady. Break ties in this order: Health, Memory, Daily living, Legal, Money, Connection",
+    "why": ""
+  },
+  {
+    "id": "R12",
+    "group": "Priority",
+    "when": "LD1 or LD2 is No",
+    "then": "Legal and documents is always in the top 3",
+    "why": "Only the person can sign these, and only while able to"
+  },
+  {
+    "id": "R13",
+    "group": "Priority",
+    "when": "Memory is at Watch or Act, and LD1 or LD2 is No",
+    "then": "T-LD1 and T-LD2 become the first tasks in the plan",
+    "why": "The window to sign can close"
+  },
+  {
+    "id": "R14",
+    "group": "Priority",
+    "when": "CC3 is Yes for any caregiver",
+    "then": "Show Caregiver capacity as a fourth item that is never ranked out",
+    "why": "The caregiver is part of the plan"
+  },
+  {
+    "id": "R15",
+    "group": "Plan",
+    "when": "Always",
+    "then": "Show the top 3 categories. Each shows one \"do this first\" task. The rest sit under Later",
+    "why": "Avoids overwhelm"
+  },
+  {
+    "id": "R16",
+    "group": "Plan",
+    "when": "Stage is Getting ahead",
+    "then": "Use Proactive tasks, lowest step number first",
+    "why": ""
+  },
+  {
+    "id": "R17",
+    "group": "Plan",
+    "when": "Stage is Things are changing",
+    "then": "Use Reactive tasks for the flagged questions first, then Proactive tasks",
+    "why": ""
+  },
+  {
+    "id": "R18",
+    "group": "Crisis",
+    "when": "Stage is In a crisis",
+    "then": "Show only Today tasks, Crisis kit tasks and T-HM4. Hide the rest until the lead marks \"things have settled\"",
+    "why": "Deal with the crisis first"
+  },
+  {
+    "id": "R19",
+    "group": "Crisis",
+    "when": "The lead marks \"things have settled\"",
+    "then": "Invite everyone to retake the assessment and return to the normal plan",
+    "why": ""
+  },
+  {
+    "id": "R20",
+    "group": "Reveal",
+    "when": "Someone who was invited has not submitted",
+    "then": "Hide everyone's answers",
+    "why": "Stops one person's answers steering the rest"
+  },
+  {
+    "id": "R21",
+    "group": "Reveal",
+    "when": "Everyone gave the same answer",
+    "then": "Label the row Aligned",
+    "why": ""
+  },
+  {
+    "id": "R22",
+    "group": "Reveal",
+    "when": "At least one Yes and one No",
+    "then": "Label the row Talk about it and add a conversation prompt",
+    "why": "A difference is a conversation, not a fight"
+  },
+  {
+    "id": "R23",
+    "group": "Reveal",
+    "when": "One person answered Yes or No and another answered \"Haven't seen\"",
+    "then": "Label the row Blind spot and prompt the observer to share what they saw",
+    "why": "The person further away just learned something"
+  },
+  {
+    "id": "R24",
+    "group": "Reveal",
+    "when": "Everyone answered \"Haven't seen\" or \"Not sure\"",
+    "then": "Label the row Find out and add it to the next-visit list",
+    "why": ""
+  },
+  {
+    "id": "R25",
+    "group": "Reveal",
+    "when": "A Legal or Money question has its concern answer from everyone",
+    "then": "Label the row Shared gap and send its task to the plan",
+    "why": ""
+  },
+  {
+    "id": "R26",
+    "group": "Reveal",
+    "when": "The question is in Caregiver capacity",
+    "then": "Show it as each person's load, never as a disagreement",
+    "why": ""
+  },
+  {
+    "id": "R27",
+    "group": "Reveal",
+    "when": "The loved one has answered",
+    "then": "Show their answers in their own column, and on any task card they bear on",
+    "why": "Includes them instead of working around them"
+  },
+  {
+    "id": "R28",
+    "group": "Pace",
+    "when": "SU4 is Just me, or SU5 is Gentle",
+    "then": "One open task at a time. The next opens when this one is done or skipped",
+    "why": ""
+  },
+  {
+    "id": "R29",
+    "group": "Pace",
+    "when": "SU5 is Steady",
+    "then": "One open task in each top-3 category",
+    "why": ""
+  },
+  {
+    "id": "R30",
+    "group": "Pace",
+    "when": "SU5 is Fast and two or more people share the work",
+    "then": "All top-3 tasks open, each lane with an owner",
+    "why": ""
+  },
+  {
+    "id": "R31",
+    "group": "Pace",
+    "when": "Two or more people share the work",
+    "then": "Offer lanes: Health (Health, Memory, Daily living), Money, and Legal. Connection is shared by all",
+    "why": "Everyone can do their part at their own pace"
+  },
+  {
+    "id": "R32",
+    "group": "Tailor",
+    "when": "SU6 is Under 65",
+    "then": "Replace Medicare tasks (T-HM1, T-MB3) with \"check current health coverage\"",
+    "why": ""
+  },
+  {
+    "id": "R33",
+    "group": "Tailor",
+    "when": "SU7 includes a memory condition or dementia",
+    "then": "Skip MT7 and T-MT2, show T-MT4, and apply R13",
+    "why": ""
+  },
+  {
+    "id": "R34",
+    "group": "Tailor",
+    "when": "LO6 is I decide",
+    "then": "Word every task as \"do with them\". No task that changes their daily life is marked done without them",
+    "why": ""
+  },
+  {
+    "id": "R35",
+    "group": "Tailor",
+    "when": "LO3 names a person and LD1 is No",
+    "then": "Show that name in T-LD1",
+    "why": ""
+  },
+  {
+    "id": "R36",
+    "group": "Tailor",
+    "when": "SU2 is Alone",
+    "then": "DL6 counts as weight 3",
+    "why": ""
+  },
+  {
+    "id": "R37",
+    "group": "Upkeep",
+    "when": "3 months since the last assessment, or a new hospital stay or fall",
+    "then": "Invite everyone to retake the assessment",
+    "why": "Situations change"
+  },
+  {
+    "id": "R38",
+    "group": "Upkeep",
+    "when": "Day 1 and day 30",
+    "then": "Ask each caregiver: how confident are you that your family is prepared? 0 to 10",
+    "why": "Confidence is the goal"
+  },
+  {
+    "id": "R39",
+    "group": "Upkeep",
+    "when": "Sending text nudges",
+    "then": "Gentle: 1 a week per person. Steady: 2. Fast: 3. None between 8 pm and 8 am local time",
+    "why": ""
+  },
+  {
+    "id": "R40",
+    "group": "Upkeep",
+    "when": "A task is marked done",
+    "then": "Show its \"who confirms it\" step from the Tasks tab",
+    "why": "The right person signs off, not the app"
+  },
+  {
+    "id": "R41",
+    "group": "Upkeep",
+    "when": "The top-3 first tasks are done, or 12 months have passed",
+    "then": "Offer T-WP1, the outside review",
+    "why": ""
+  }
+]

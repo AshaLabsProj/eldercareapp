@@ -1,0 +1,1339 @@
+[
+  {
+    "id": "SU1",
+    "category": "Setup",
+    "question": "How often do you see them in person?",
+    "concern_answer": "None (sets rules)",
+    "weight": 0,
+    "urgency": "Routine",
+    "pass": "Core",
+    "who_answers": "Each caregiver",
+    "answer_options": [
+      "Daily",
+      "Weekly",
+      "Monthly",
+      "A few times a year",
+      "Rarely"
+    ],
+    "in_side_by_side": "Shown beside each person's answers",
+    "why_we_ask": "Shows how much each person is in a position to notice.",
+    "source": "App design",
+    "links": [
+      "R02",
+      "R23"
+    ]
+  },
+  {
+    "id": "SU2",
+    "category": "Setup",
+    "question": "Where do they live?",
+    "concern_answer": "None (sets rules)",
+    "weight": 0,
+    "urgency": "Routine",
+    "pass": "Core",
+    "who_answers": "Lead only",
+    "answer_options": [
+      "Alone",
+      "With spouse or partner",
+      "With family",
+      "Assisted living or care home"
+    ],
+    "in_side_by_side": "No",
+    "why_we_ask": "Changes which safety questions matter most.",
+    "source": "App design",
+    "links": [
+      "R36"
+    ]
+  },
+  {
+    "id": "SU3",
+    "category": "Setup",
+    "question": "In the last 30 days, has there been a hospital stay, ER visit, serious fall or sudden change?",
+    "concern_answer": "Yes",
+    "weight": 0,
+    "urgency": "Routine",
+    "pass": "Core",
+    "who_answers": "Each caregiver",
+    "answer_options": [
+      "Yes",
+      "No",
+      "Not sure"
+    ],
+    "in_side_by_side": "Yes",
+    "why_we_ask": "Decides whether the plan starts in crisis mode.",
+    "source": "App design",
+    "links": [
+      "R07"
+    ]
+  },
+  {
+    "id": "SU4",
+    "category": "Setup",
+    "question": "How many people can share the work?",
+    "concern_answer": "None (sets rules)",
+    "weight": 0,
+    "urgency": "Routine",
+    "pass": "Core",
+    "who_answers": "Lead only",
+    "answer_options": [
+      "Just me",
+      "2",
+      "3 or more"
+    ],
+    "in_side_by_side": "No",
+    "why_we_ask": "Decides between one path and shared lanes.",
+    "source": "App design",
+    "links": [
+      "R28",
+      "R31"
+    ]
+  },
+  {
+    "id": "SU5",
+    "category": "Setup",
+    "question": "What pace suits you right now?",
+    "concern_answer": "None (sets rules)",
+    "weight": 0,
+    "urgency": "Routine",
+    "pass": "Core",
+    "who_answers": "Each caregiver",
+    "answer_options": [
+      "Gentle: one thing at a time",
+      "Steady",
+      "Fast: we have help and a deadline"
+    ],
+    "in_side_by_side": "Shown beside each person's answers",
+    "why_we_ask": "Sets how many tasks are open and how often texts arrive.",
+    "source": "App design",
+    "links": [
+      "R28",
+      "R29",
+      "R30",
+      "R39"
+    ]
+  },
+  {
+    "id": "SU6",
+    "category": "Setup",
+    "question": "How old are they?",
+    "concern_answer": "None (sets rules)",
+    "weight": 0,
+    "urgency": "Routine",
+    "pass": "Core",
+    "who_answers": "Lead only",
+    "answer_options": [
+      "Under 65",
+      "65 to 74",
+      "75 to 84",
+      "85 or older"
+    ],
+    "in_side_by_side": "No",
+    "why_we_ask": "Switches Medicare tasks on or off.",
+    "source": "App design",
+    "links": [
+      "R32"
+    ]
+  },
+  {
+    "id": "SU7",
+    "category": "Setup",
+    "question": "Has a doctor diagnosed any of these? Pick all that apply.",
+    "concern_answer": "None (sets rules)",
+    "weight": 0,
+    "urgency": "Routine",
+    "pass": "Core",
+    "who_answers": "Lead only",
+    "answer_options": [
+      "Memory condition or dementia",
+      "Heart condition",
+      "Diabetes",
+      "Stroke",
+      "Parkinson's",
+      "Cancer",
+      "None",
+      "Not sure"
+    ],
+    "in_side_by_side": "No",
+    "why_we_ask": "Tailors tasks. Never used to guess a diagnosis.",
+    "source": "App design",
+    "links": [
+      "R33"
+    ]
+  },
+  {
+    "id": "HM1",
+    "category": "Health and medications",
+    "question": "In the last 3 months, have they missed or mixed up medications?",
+    "concern_answer": "Yes",
+    "weight": 3,
+    "urgency": "Routine",
+    "pass": "Core",
+    "who_answers": "Each caregiver",
+    "answer_options": [
+      "Yes",
+      "No",
+      "Haven't seen",
+      "Not sure"
+    ],
+    "in_side_by_side": "Yes",
+    "why_we_ask": "Medication mix-ups are common, fixable, and worth catching early.",
+    "source": "National Institute on Aging; Caregiver Action Network",
+    "links": [
+      "T-HM2"
+    ]
+  },
+  {
+    "id": "HM2",
+    "category": "Health and medications",
+    "question": "Have they seen a primary care doctor in the last 12 months?",
+    "concern_answer": "No",
+    "weight": 2,
+    "urgency": "Routine",
+    "pass": "Core",
+    "who_answers": "Each caregiver",
+    "answer_options": [
+      "Yes",
+      "No",
+      "Haven't seen",
+      "Not sure"
+    ],
+    "in_side_by_side": "Yes",
+    "why_we_ask": "A yearly visit is where small changes get noticed.",
+    "source": "Medicare.gov; National Institute on Aging",
+    "links": [
+      "T-HM1"
+    ]
+  },
+  {
+    "id": "HM3",
+    "category": "Health and medications",
+    "question": "Is there one up-to-date list of all their medications, doses and doctors?",
+    "concern_answer": "No",
+    "weight": 2,
+    "urgency": "Routine",
+    "pass": "Core",
+    "who_answers": "Each caregiver",
+    "answer_options": [
+      "Yes",
+      "No",
+      "Haven't seen",
+      "Not sure"
+    ],
+    "in_side_by_side": "Yes",
+    "why_we_ask": "This list is the first thing any doctor or hospital asks for.",
+    "source": "Caregiver Action Network",
+    "links": [
+      "T-HM2"
+    ]
+  },
+  {
+    "id": "HM4",
+    "category": "Health and medications",
+    "question": "In the last 12 months, have they had an ER visit or hospital stay?",
+    "concern_answer": "Yes",
+    "weight": 2,
+    "urgency": "Routine",
+    "pass": "Core",
+    "who_answers": "Each caregiver",
+    "answer_options": [
+      "Yes",
+      "No",
+      "Haven't seen",
+      "Not sure"
+    ],
+    "in_side_by_side": "Yes",
+    "why_we_ask": "The weeks after a hospital stay are when follow-up matters most.",
+    "source": "Medicare.gov",
+    "links": [
+      "T-HM4"
+    ]
+  },
+  {
+    "id": "HM5",
+    "category": "Health and medications",
+    "question": "In the last 3 months, have you noticed weight loss or eating much less than usual?",
+    "concern_answer": "Yes",
+    "weight": 2,
+    "urgency": "Routine",
+    "pass": "Follow-up",
+    "who_answers": "Each caregiver",
+    "answer_options": [
+      "Yes",
+      "No",
+      "Haven't seen",
+      "Not sure"
+    ],
+    "in_side_by_side": "Yes",
+    "why_we_ask": "Appetite changes often have a treatable cause.",
+    "source": "National Institute on Aging",
+    "links": [
+      "T-HM5",
+      "T-DL5"
+    ]
+  },
+  {
+    "id": "HM6",
+    "category": "Health and medications",
+    "question": "Does trouble hearing or seeing get in the way of daily life?",
+    "concern_answer": "Yes",
+    "weight": 1,
+    "urgency": "Routine",
+    "pass": "Follow-up",
+    "who_answers": "Each caregiver",
+    "answer_options": [
+      "Yes",
+      "No",
+      "Haven't seen",
+      "Not sure"
+    ],
+    "in_side_by_side": "Yes",
+    "why_we_ask": "Hearing and vision loss can look like confusion or withdrawal.",
+    "source": "National Institute on Aging",
+    "links": [
+      "T-HM6"
+    ]
+  },
+  {
+    "id": "HM7",
+    "category": "Health and medications",
+    "question": "Does someone go with them to medical appointments, or get the notes afterwards?",
+    "concern_answer": "No",
+    "weight": 1,
+    "urgency": "Routine",
+    "pass": "Follow-up",
+    "who_answers": "Each caregiver",
+    "answer_options": [
+      "Yes",
+      "No",
+      "Haven't seen",
+      "Not sure"
+    ],
+    "in_side_by_side": "Yes",
+    "why_we_ask": "A second set of ears catches what gets missed.",
+    "source": "Caregiver Action Network",
+    "links": [
+      "T-HM3"
+    ]
+  },
+  {
+    "id": "MT1",
+    "category": "Memory and thinking",
+    "question": "In the last 3 months, have they got lost or confused somewhere familiar?",
+    "concern_answer": "Yes",
+    "weight": 3,
+    "urgency": "Routine",
+    "pass": "Core",
+    "who_answers": "Each caregiver",
+    "answer_options": [
+      "Yes",
+      "No",
+      "Haven't seen",
+      "Not sure"
+    ],
+    "in_side_by_side": "Yes",
+    "why_we_ask": "One of the clearer signs that is worth raising with a doctor.",
+    "source": "Alzheimer's Association",
+    "links": [
+      "T-MT1",
+      "T-MT2"
+    ]
+  },
+  {
+    "id": "MT2",
+    "category": "Memory and thinking",
+    "question": "Do they repeat the same questions or stories within a short time, more than they used to?",
+    "concern_answer": "Yes",
+    "weight": 2,
+    "urgency": "Routine",
+    "pass": "Core",
+    "who_answers": "Each caregiver",
+    "answer_options": [
+      "Yes",
+      "No",
+      "Haven't seen",
+      "Not sure"
+    ],
+    "in_side_by_side": "Yes",
+    "why_we_ask": "The change from their usual self matters more than the habit.",
+    "source": "Alzheimer's Association; National Institute on Aging",
+    "links": [
+      "T-MT1",
+      "T-MT2"
+    ]
+  },
+  {
+    "id": "MT3",
+    "category": "Memory and thinking",
+    "question": "Have they had new trouble with familiar tasks, like the stove, the phone or a recipe they know well?",
+    "concern_answer": "Yes",
+    "weight": 2,
+    "urgency": "Routine",
+    "pass": "Core",
+    "who_answers": "Each caregiver",
+    "answer_options": [
+      "Yes",
+      "No",
+      "Haven't seen",
+      "Not sure"
+    ],
+    "in_side_by_side": "Yes",
+    "why_we_ask": "New trouble with old routines is a useful, concrete thing to report.",
+    "source": "Alzheimer's Association",
+    "links": [
+      "T-MT1",
+      "T-MT2"
+    ]
+  },
+  {
+    "id": "MT6",
+    "category": "Memory and thinking",
+    "question": "Have they left home and been unable to find their way back?",
+    "concern_answer": "Yes",
+    "weight": 3,
+    "urgency": "Today",
+    "pass": "Core",
+    "who_answers": "Each caregiver",
+    "answer_options": [
+      "Yes",
+      "No",
+      "Haven't seen",
+      "Not sure"
+    ],
+    "in_side_by_side": "Yes",
+    "why_we_ask": "This is a safety matter, and there is a helpline for exactly this.",
+    "source": "Alzheimer's Association",
+    "links": [
+      "T-MT5"
+    ]
+  },
+  {
+    "id": "MT4",
+    "category": "Memory and thinking",
+    "question": "Have they missed bills, appointments or events they would normally remember?",
+    "concern_answer": "Yes",
+    "weight": 2,
+    "urgency": "Routine",
+    "pass": "Follow-up",
+    "who_answers": "Each caregiver",
+    "answer_options": [
+      "Yes",
+      "No",
+      "Haven't seen",
+      "Not sure"
+    ],
+    "in_side_by_side": "Yes",
+    "why_we_ask": "Missed routines are easy to date and describe to a doctor.",
+    "source": "Alzheimer's Association",
+    "links": [
+      "T-MT1",
+      "T-MB1"
+    ]
+  },
+  {
+    "id": "MT5",
+    "category": "Memory and thinking",
+    "question": "Has their judgment changed, such as giving money away or dressing wrong for the weather?",
+    "concern_answer": "Yes",
+    "weight": 2,
+    "urgency": "Routine",
+    "pass": "Follow-up",
+    "who_answers": "Each caregiver",
+    "answer_options": [
+      "Yes",
+      "No",
+      "Haven't seen",
+      "Not sure"
+    ],
+    "in_side_by_side": "Yes",
+    "why_we_ask": "Judgment changes also raise the risk of scams.",
+    "source": "Alzheimer's Association",
+    "links": [
+      "T-MT1",
+      "T-MT3"
+    ]
+  },
+  {
+    "id": "MT7",
+    "category": "Memory and thinking",
+    "question": "Has a doctor ever checked their memory and thinking?",
+    "concern_answer": "No",
+    "weight": 1,
+    "urgency": "Routine",
+    "pass": "Follow-up",
+    "who_answers": "Each caregiver",
+    "answer_options": [
+      "Yes",
+      "No",
+      "Haven't seen",
+      "Not sure"
+    ],
+    "in_side_by_side": "Yes",
+    "why_we_ask": "A baseline makes later changes easier to see.",
+    "source": "National Institute on Aging; Medicare.gov",
+    "links": [
+      "T-MT2"
+    ]
+  },
+  {
+    "id": "DL1",
+    "category": "Daily living and home safety",
+    "question": "In the last 12 months, have they fallen, or do they seem unsteady on their feet?",
+    "concern_answer": "Yes",
+    "weight": 3,
+    "urgency": "Routine",
+    "pass": "Core",
+    "who_answers": "Each caregiver",
+    "answer_options": [
+      "Yes",
+      "No",
+      "Haven't seen",
+      "Not sure"
+    ],
+    "in_side_by_side": "Yes",
+    "why_we_ask": "Falls are often preventable once a doctor knows about them.",
+    "source": "National Council on Aging; National Institute on Aging",
+    "links": [
+      "T-DL1",
+      "T-DL2"
+    ]
+  },
+  {
+    "id": "DL2",
+    "category": "Daily living and home safety",
+    "question": "Do they need help with bathing, dressing or getting to the toilet?",
+    "concern_answer": "Yes",
+    "weight": 3,
+    "urgency": "Routine",
+    "pass": "Core",
+    "who_answers": "Each caregiver",
+    "answer_options": [
+      "Yes",
+      "No",
+      "Haven't seen",
+      "Not sure"
+    ],
+    "in_side_by_side": "Yes",
+    "why_we_ask": "These are the basics that decide how much help is needed at home.",
+    "source": "National Institute on Aging",
+    "links": [
+      "T-DL3",
+      "T-DL4"
+    ]
+  },
+  {
+    "id": "DL4",
+    "category": "Daily living and home safety",
+    "question": "If they drive: have there been new dents, near misses, tickets or getting lost?",
+    "concern_answer": "Yes",
+    "weight": 3,
+    "urgency": "This week",
+    "pass": "Core",
+    "who_answers": "Each caregiver",
+    "answer_options": [
+      "Yes",
+      "No",
+      "Haven't seen",
+      "Not sure",
+      "Doesn't drive"
+    ],
+    "in_side_by_side": "Yes",
+    "why_we_ask": "Driving is about safety and independence, so it needs a plan, not a confrontation.",
+    "source": "National Institute on Aging; AARP",
+    "links": [
+      "T-DL8"
+    ]
+  },
+  {
+    "id": "DL6",
+    "category": "Daily living and home safety",
+    "question": "Could they get help in an emergency: reach a phone, an alert device or a neighbor with a key?",
+    "concern_answer": "No",
+    "weight": 2,
+    "urgency": "Routine",
+    "pass": "Core",
+    "who_answers": "Each caregiver",
+    "answer_options": [
+      "Yes",
+      "No",
+      "Haven't seen",
+      "Not sure"
+    ],
+    "in_side_by_side": "Yes",
+    "why_we_ask": "A simple plan turns a frightening event into a manageable one.",
+    "source": "National Institute on Aging",
+    "links": [
+      "T-DL6"
+    ]
+  },
+  {
+    "id": "DL3",
+    "category": "Daily living and home safety",
+    "question": "Are they keeping up with meals, laundry and housekeeping the way they used to?",
+    "concern_answer": "No",
+    "weight": 2,
+    "urgency": "Routine",
+    "pass": "Follow-up",
+    "who_answers": "Each caregiver",
+    "answer_options": [
+      "Yes",
+      "No",
+      "Haven't seen",
+      "Not sure"
+    ],
+    "in_side_by_side": "Yes",
+    "why_we_ask": "Slipping routines are often the first visible sign that help is needed.",
+    "source": "National Institute on Aging; Meals on Wheels America",
+    "links": [
+      "T-DL3",
+      "T-DL5"
+    ]
+  },
+  {
+    "id": "DL5",
+    "category": "Daily living and home safety",
+    "question": "Is the home set up for safety: good lighting, clear walkways, rails where needed?",
+    "concern_answer": "No",
+    "weight": 2,
+    "urgency": "Routine",
+    "pass": "Follow-up",
+    "who_answers": "Each caregiver",
+    "answer_options": [
+      "Yes",
+      "No",
+      "Haven't seen",
+      "Not sure"
+    ],
+    "in_side_by_side": "Yes",
+    "why_we_ask": "Small fixes at home lower the chance of a fall.",
+    "source": "National Institute on Aging; National Council on Aging",
+    "links": [
+      "T-DL2"
+    ]
+  },
+  {
+    "id": "DL7",
+    "category": "Daily living and home safety",
+    "question": "Do they have a reliable way to get to appointments, groceries and social activities?",
+    "concern_answer": "No",
+    "weight": 1,
+    "urgency": "Routine",
+    "pass": "Follow-up",
+    "who_answers": "Each caregiver",
+    "answer_options": [
+      "Yes",
+      "No",
+      "Haven't seen",
+      "Not sure"
+    ],
+    "in_side_by_side": "Yes",
+    "why_we_ask": "Without rides, health and social life both shrink.",
+    "source": "Eldercare Locator",
+    "links": [
+      "T-DL7"
+    ]
+  },
+  {
+    "id": "MB1",
+    "category": "Money and benefits",
+    "question": "In the last 3 months, have bills gone unpaid or been paid twice, or has mail piled up unopened?",
+    "concern_answer": "Yes",
+    "weight": 2,
+    "urgency": "Routine",
+    "pass": "Core",
+    "who_answers": "Each caregiver",
+    "answer_options": [
+      "Yes",
+      "No",
+      "Haven't seen",
+      "Not sure"
+    ],
+    "in_side_by_side": "Yes",
+    "why_we_ask": "Bill trouble is easy to fix once someone can see it.",
+    "source": "AARP",
+    "links": [
+      "T-MB1"
+    ]
+  },
+  {
+    "id": "MB2",
+    "category": "Money and benefits",
+    "question": "Does someone they trust know what accounts, income and regular bills they have?",
+    "concern_answer": "No",
+    "weight": 2,
+    "urgency": "Routine",
+    "pass": "Core",
+    "who_answers": "Each caregiver",
+    "answer_options": [
+      "Yes",
+      "No",
+      "Haven't seen",
+      "Not sure"
+    ],
+    "in_side_by_side": "Yes",
+    "why_we_ask": "In an emergency, someone has to keep the lights on.",
+    "source": "AARP; Family Caregiver Alliance",
+    "links": [
+      "T-MB1"
+    ]
+  },
+  {
+    "id": "MB3",
+    "category": "Money and benefits",
+    "question": "Do you know what health coverage they have, such as Medicare, a supplement, a drug plan or Medicaid?",
+    "concern_answer": "No",
+    "weight": 2,
+    "urgency": "Routine",
+    "pass": "Core",
+    "who_answers": "Each caregiver",
+    "answer_options": [
+      "Yes",
+      "No",
+      "Haven't seen",
+      "Not sure"
+    ],
+    "in_side_by_side": "Yes",
+    "why_we_ask": "Coverage decides what care costs and which providers they can use.",
+    "source": "Medicare.gov; SHIP",
+    "links": [
+      "T-MB2",
+      "T-MB3"
+    ]
+  },
+  {
+    "id": "MB5",
+    "category": "Money and benefits",
+    "question": "Have there been unusual withdrawals, new people asking for money, or pressure to change a will?",
+    "concern_answer": "Yes",
+    "weight": 3,
+    "urgency": "Today",
+    "pass": "Core",
+    "who_answers": "Each caregiver",
+    "answer_options": [
+      "Yes",
+      "No",
+      "Haven't seen",
+      "Not sure"
+    ],
+    "in_side_by_side": "Yes",
+    "why_we_ask": "Acting quickly can stop losses, and banks have teams for this.",
+    "source": "National Center on Elder Abuse",
+    "links": [
+      "T-MB6"
+    ]
+  },
+  {
+    "id": "MB4",
+    "category": "Money and benefits",
+    "question": "Has anyone checked whether they qualify for help with prescriptions, food, utilities or taxes?",
+    "concern_answer": "No",
+    "weight": 1,
+    "urgency": "Routine",
+    "pass": "Follow-up",
+    "who_answers": "Each caregiver",
+    "answer_options": [
+      "Yes",
+      "No",
+      "Haven't seen",
+      "Not sure"
+    ],
+    "in_side_by_side": "Yes",
+    "why_we_ask": "Many older adults miss benefits they are entitled to.",
+    "source": "National Council on Aging",
+    "links": [
+      "T-MB4"
+    ]
+  },
+  {
+    "id": "MB6",
+    "category": "Money and benefits",
+    "question": "Is there a plan for how care would be paid for if they needed more help?",
+    "concern_answer": "No",
+    "weight": 1,
+    "urgency": "Routine",
+    "pass": "Follow-up",
+    "who_answers": "Each caregiver",
+    "answer_options": [
+      "Yes",
+      "No",
+      "Haven't seen",
+      "Not sure"
+    ],
+    "in_side_by_side": "Yes",
+    "why_we_ask": "Knowing the options early gives the family more choices.",
+    "source": "Medicare.gov; National Academy of Elder Law Attorneys",
+    "links": [
+      "T-MB5"
+    ]
+  },
+  {
+    "id": "LD1",
+    "category": "Legal and documents",
+    "question": "Have they named someone to make health decisions if they cannot?",
+    "concern_answer": "No",
+    "weight": 2,
+    "urgency": "Routine",
+    "pass": "Core",
+    "who_answers": "Each caregiver",
+    "answer_options": [
+      "Yes",
+      "No",
+      "Haven't seen",
+      "Not sure"
+    ],
+    "in_side_by_side": "Yes",
+    "why_we_ask": "Only they can sign this, and only while they are able to.",
+    "source": "The Conversation Project; National Academy of Elder Law Attorneys",
+    "links": [
+      "T-LD1"
+    ]
+  },
+  {
+    "id": "LD2",
+    "category": "Legal and documents",
+    "question": "Have they named someone to handle money and legal matters if they cannot?",
+    "concern_answer": "No",
+    "weight": 2,
+    "urgency": "Routine",
+    "pass": "Core",
+    "who_answers": "Each caregiver",
+    "answer_options": [
+      "Yes",
+      "No",
+      "Haven't seen",
+      "Not sure"
+    ],
+    "in_side_by_side": "Yes",
+    "why_we_ask": "Without it, the family may need a court to step in.",
+    "source": "National Academy of Elder Law Attorneys",
+    "links": [
+      "T-LD2"
+    ]
+  },
+  {
+    "id": "LD4",
+    "category": "Legal and documents",
+    "question": "Do they have a will or trust that has been reviewed in the last 5 years?",
+    "concern_answer": "No",
+    "weight": 2,
+    "urgency": "Routine",
+    "pass": "Core",
+    "who_answers": "Each caregiver",
+    "answer_options": [
+      "Yes",
+      "No",
+      "Haven't seen",
+      "Not sure"
+    ],
+    "in_side_by_side": "Yes",
+    "why_we_ask": "An up-to-date plan keeps decisions in the family's hands.",
+    "source": "National Academy of Elder Law Attorneys",
+    "links": [
+      "T-LD4"
+    ]
+  },
+  {
+    "id": "LD5",
+    "category": "Legal and documents",
+    "question": "Do you know where their important documents are kept?",
+    "concern_answer": "No",
+    "weight": 2,
+    "urgency": "Routine",
+    "pass": "Core",
+    "who_answers": "Each caregiver",
+    "answer_options": [
+      "Yes",
+      "No",
+      "Haven't seen",
+      "Not sure"
+    ],
+    "in_side_by_side": "Yes",
+    "why_we_ask": "Knowing where things are is half of being prepared.",
+    "source": "AARP",
+    "links": [
+      "T-LD5"
+    ]
+  },
+  {
+    "id": "LD3",
+    "category": "Legal and documents",
+    "question": "Have they written down their wishes for care?",
+    "concern_answer": "No",
+    "weight": 2,
+    "urgency": "Routine",
+    "pass": "Follow-up",
+    "who_answers": "Each caregiver",
+    "answer_options": [
+      "Yes",
+      "No",
+      "Haven't seen",
+      "Not sure"
+    ],
+    "in_side_by_side": "Yes",
+    "why_we_ask": "Written wishes spare the family from guessing.",
+    "source": "The Conversation Project",
+    "links": [
+      "T-LD3"
+    ]
+  },
+  {
+    "id": "LD6",
+    "category": "Legal and documents",
+    "question": "Have they signed a release so doctors can talk with a family member?",
+    "concern_answer": "No",
+    "weight": 2,
+    "urgency": "Routine",
+    "pass": "Follow-up",
+    "who_answers": "Each caregiver",
+    "answer_options": [
+      "Yes",
+      "No",
+      "Haven't seen",
+      "Not sure"
+    ],
+    "in_side_by_side": "Yes",
+    "why_we_ask": "Without it, a doctor's office may not be able to share updates.",
+    "source": "Caregiver Action Network",
+    "links": [
+      "T-HM3"
+    ]
+  },
+  {
+    "id": "LD7",
+    "category": "Legal and documents",
+    "question": "Are the beneficiaries on their accounts and insurance up to date?",
+    "concern_answer": "No",
+    "weight": 1,
+    "urgency": "Routine",
+    "pass": "Follow-up",
+    "who_answers": "Each caregiver",
+    "answer_options": [
+      "Yes",
+      "No",
+      "Haven't seen",
+      "Not sure"
+    ],
+    "in_side_by_side": "Yes",
+    "why_we_ask": "Beneficiary forms usually override a will.",
+    "source": "National Academy of Elder Law Attorneys",
+    "links": [
+      "T-LD6"
+    ]
+  },
+  {
+    "id": "CM1",
+    "category": "Connection and mood",
+    "question": "In a typical week, do they see or talk with friends, family or neighbors?",
+    "concern_answer": "No",
+    "weight": 2,
+    "urgency": "Routine",
+    "pass": "Core",
+    "who_answers": "Each caregiver",
+    "answer_options": [
+      "Yes",
+      "No",
+      "Haven't seen",
+      "Not sure"
+    ],
+    "in_side_by_side": "Yes",
+    "why_we_ask": "Regular contact protects both mood and health.",
+    "source": "National Institute on Aging",
+    "links": [
+      "T-CM1"
+    ]
+  },
+  {
+    "id": "CM3",
+    "category": "Connection and mood",
+    "question": "Over the last month, have they seemed down, withdrawn or unusually anxious most days?",
+    "concern_answer": "Yes",
+    "weight": 2,
+    "urgency": "Routine",
+    "pass": "Core",
+    "who_answers": "Each caregiver",
+    "answer_options": [
+      "Yes",
+      "No",
+      "Haven't seen",
+      "Not sure"
+    ],
+    "in_side_by_side": "Yes",
+    "why_we_ask": "Low mood is treatable and is not a normal part of aging.",
+    "source": "National Institute on Aging",
+    "links": [
+      "T-CM3"
+    ]
+  },
+  {
+    "id": "CM6",
+    "category": "Connection and mood",
+    "question": "Have you seen signs that anyone is treating them badly or neglecting them?",
+    "concern_answer": "Yes",
+    "weight": 3,
+    "urgency": "Today",
+    "pass": "Core",
+    "who_answers": "Each caregiver",
+    "answer_options": [
+      "Yes",
+      "No",
+      "Haven't seen",
+      "Not sure"
+    ],
+    "in_side_by_side": "Yes",
+    "why_we_ask": "Rare, but there are people whose job is to help with exactly this.",
+    "source": "National Center on Elder Abuse",
+    "links": [
+      "T-CM5"
+    ]
+  },
+  {
+    "id": "CM2",
+    "category": "Connection and mood",
+    "question": "Have they stopped activities they used to enjoy, such as faith community, clubs or hobbies?",
+    "concern_answer": "Yes",
+    "weight": 2,
+    "urgency": "Routine",
+    "pass": "Follow-up",
+    "who_answers": "Each caregiver",
+    "answer_options": [
+      "Yes",
+      "No",
+      "Haven't seen",
+      "Not sure"
+    ],
+    "in_side_by_side": "Yes",
+    "why_we_ask": "The reason is often practical: rides, hearing or energy.",
+    "source": "National Institute on Aging",
+    "links": [
+      "T-CM2"
+    ]
+  },
+  {
+    "id": "CM4",
+    "category": "Connection and mood",
+    "question": "Have they lost a spouse, close friend or pet in the last year?",
+    "concern_answer": "Yes",
+    "weight": 1,
+    "urgency": "Routine",
+    "pass": "Follow-up",
+    "who_answers": "Each caregiver",
+    "answer_options": [
+      "Yes",
+      "No",
+      "Haven't seen",
+      "Not sure"
+    ],
+    "in_side_by_side": "Yes",
+    "why_we_ask": "Grief changes routines, appetite and sleep.",
+    "source": "National Institute on Aging",
+    "links": [
+      "T-CM4"
+    ]
+  },
+  {
+    "id": "CM5",
+    "category": "Connection and mood",
+    "question": "Do they eat most meals alone?",
+    "concern_answer": "Yes",
+    "weight": 1,
+    "urgency": "Routine",
+    "pass": "Follow-up",
+    "who_answers": "Each caregiver",
+    "answer_options": [
+      "Yes",
+      "No",
+      "Haven't seen",
+      "Not sure"
+    ],
+    "in_side_by_side": "Yes",
+    "why_we_ask": "Shared meals bring both food and company.",
+    "source": "Meals on Wheels America",
+    "links": [
+      "T-DL5",
+      "T-CM1"
+    ]
+  },
+  {
+    "id": "CC1",
+    "category": "Caregiver capacity",
+    "question": "In a typical week, how many hours do you spend helping them?",
+    "concern_answer": "20 or more",
+    "weight": 2,
+    "urgency": "Routine",
+    "pass": "Core",
+    "who_answers": "Each caregiver, about themselves",
+    "answer_options": [
+      "0 to 4",
+      "5 to 9",
+      "10 to 19",
+      "20 or more"
+    ],
+    "in_side_by_side": "Shown as each person's load",
+    "why_we_ask": "Makes the load visible so it can be shared.",
+    "source": "Family Caregiver Alliance; National Alliance for Caregiving",
+    "links": [
+      "T-CC1"
+    ]
+  },
+  {
+    "id": "CC2",
+    "category": "Caregiver capacity",
+    "question": "Is there someone who can step in for you for a day or a week?",
+    "concern_answer": "No",
+    "weight": 2,
+    "urgency": "Routine",
+    "pass": "Core",
+    "who_answers": "Each caregiver, about themselves",
+    "answer_options": [
+      "Yes",
+      "No",
+      "Not sure"
+    ],
+    "in_side_by_side": "Shown as each person's load",
+    "why_we_ask": "Backup is what makes caregiving sustainable.",
+    "source": "ARCH National Respite Network",
+    "links": [
+      "T-CC1"
+    ]
+  },
+  {
+    "id": "CC3",
+    "category": "Caregiver capacity",
+    "question": "In the last month, have you felt overwhelmed by this more often than not?",
+    "concern_answer": "Yes",
+    "weight": 3,
+    "urgency": "Routine",
+    "pass": "Core",
+    "who_answers": "Each caregiver, about themselves",
+    "answer_options": [
+      "Yes",
+      "No",
+      "Not sure"
+    ],
+    "in_side_by_side": "Shown as each person's load",
+    "why_we_ask": "You are part of the plan. Your limits count.",
+    "source": "Family Caregiver Alliance; Caregiver Action Network",
+    "links": [
+      "T-CC2"
+    ]
+  },
+  {
+    "id": "CC4",
+    "category": "Caregiver capacity",
+    "question": "Has helping them affected your work, health or finances?",
+    "concern_answer": "Yes",
+    "weight": 2,
+    "urgency": "Routine",
+    "pass": "Follow-up",
+    "who_answers": "Each caregiver, about themselves",
+    "answer_options": [
+      "Yes",
+      "No",
+      "Not sure"
+    ],
+    "in_side_by_side": "Shown as each person's load",
+    "why_we_ask": "Naming the cost is the first step to reducing it.",
+    "source": "Family Caregiver Alliance; AARP",
+    "links": [
+      "T-CC3"
+    ]
+  },
+  {
+    "id": "CC5",
+    "category": "Caregiver capacity",
+    "question": "Do you live more than an hour away from them?",
+    "concern_answer": "Yes",
+    "weight": 1,
+    "urgency": "Routine",
+    "pass": "Follow-up",
+    "who_answers": "Each caregiver, about themselves",
+    "answer_options": [
+      "Yes",
+      "No"
+    ],
+    "in_side_by_side": "Shown as each person's load",
+    "why_we_ask": "Distance changes which tasks you can own.",
+    "source": "Aging Life Care Association",
+    "links": [
+      "T-CC4"
+    ]
+  },
+  {
+    "id": "CC6",
+    "category": "Caregiver capacity",
+    "question": "Is the work shared in a way that feels fair to you?",
+    "concern_answer": "No",
+    "weight": 2,
+    "urgency": "Routine",
+    "pass": "Follow-up",
+    "who_answers": "Each caregiver, about themselves",
+    "answer_options": [
+      "Yes",
+      "No",
+      "Not sure"
+    ],
+    "in_side_by_side": "Shown as each person's load",
+    "why_we_ask": "Fairness is easier to discuss when everyone sees the same list.",
+    "source": "Family Caregiver Alliance",
+    "links": [
+      "T-CC5"
+    ]
+  },
+  {
+    "id": "CC7",
+    "category": "Caregiver capacity",
+    "question": "Do you have time for your own health appointments and rest?",
+    "concern_answer": "No",
+    "weight": 2,
+    "urgency": "Routine",
+    "pass": "Follow-up",
+    "who_answers": "Each caregiver, about themselves",
+    "answer_options": [
+      "Yes",
+      "No",
+      "Not sure"
+    ],
+    "in_side_by_side": "Shown as each person's load",
+    "why_we_ask": "Caregivers who skip their own care burn out sooner.",
+    "source": "Family Caregiver Alliance",
+    "links": [
+      "T-CC6"
+    ]
+  },
+  {
+    "id": "LO1",
+    "category": "What matters to me",
+    "question": "What matters most to you about how you live day to day? Pick up to three.",
+    "concern_answer": "None (shown to family)",
+    "weight": 0,
+    "urgency": "Routine",
+    "pass": "Core",
+    "who_answers": "Loved one",
+    "answer_options": [
+      "Staying in my home",
+      "Being near family",
+      "My independence",
+      "My faith community",
+      "My privacy",
+      "My pets",
+      "Not being a burden",
+      "Something else"
+    ],
+    "in_side_by_side": "Own column",
+    "why_we_ask": "The plan should protect what they care about most.",
+    "source": "The Conversation Project",
+    "links": [
+      "R27"
+    ]
+  },
+  {
+    "id": "LO2",
+    "category": "What matters to me",
+    "question": "Has anything got harder lately that you would like help with?",
+    "concern_answer": "None (shown to family)",
+    "weight": 0,
+    "urgency": "Routine",
+    "pass": "Core",
+    "who_answers": "Loved one",
+    "answer_options": [
+      "Getting around",
+      "Cooking",
+      "Medicines",
+      "Bills and paperwork",
+      "Driving",
+      "Remembering things",
+      "Nothing",
+      "Something else"
+    ],
+    "in_side_by_side": "Own column",
+    "why_we_ask": "Their own view of what is hard is the best starting point.",
+    "source": "National Institute on Aging",
+    "links": [
+      "R27"
+    ]
+  },
+  {
+    "id": "LO3",
+    "category": "What matters to me",
+    "question": "Who would you want to speak for you if you could not speak for yourself?",
+    "concern_answer": "None (shown to family)",
+    "weight": 0,
+    "urgency": "Routine",
+    "pass": "Core",
+    "who_answers": "Loved one",
+    "answer_options": [
+      "A name",
+      "Not decided yet"
+    ],
+    "in_side_by_side": "Own column",
+    "why_we_ask": "Their choice goes straight into the health care proxy task.",
+    "source": "The Conversation Project",
+    "links": [
+      "R35",
+      "T-LD1"
+    ]
+  },
+  {
+    "id": "LO4",
+    "category": "What matters to me",
+    "question": "What worries you most about getting help?",
+    "concern_answer": "None (shown to family)",
+    "weight": 0,
+    "urgency": "Routine",
+    "pass": "Core",
+    "who_answers": "Loved one",
+    "answer_options": [
+      "Losing my independence",
+      "The cost",
+      "Strangers in my home",
+      "Being moved",
+      "Burdening my family",
+      "Nothing"
+    ],
+    "in_side_by_side": "Own column",
+    "why_we_ask": "Their worries shape how each task is suggested.",
+    "source": "The Conversation Project",
+    "links": [
+      "R27"
+    ]
+  },
+  {
+    "id": "LO5",
+    "category": "What matters to me",
+    "question": "What would you like your family to know, or to stop doing?",
+    "concern_answer": "None (shown to family)",
+    "weight": 0,
+    "urgency": "Routine",
+    "pass": "Core",
+    "who_answers": "Loved one",
+    "answer_options": [
+      "Free text"
+    ],
+    "in_side_by_side": "Own column",
+    "why_we_ask": "Gives them a direct voice in the plan.",
+    "source": "The Conversation Project",
+    "links": [
+      "R27"
+    ]
+  },
+  {
+    "id": "LO6",
+    "category": "What matters to me",
+    "question": "How do you want to be involved in decisions?",
+    "concern_answer": "None (shown to family)",
+    "weight": 0,
+    "urgency": "Routine",
+    "pass": "Core",
+    "who_answers": "Loved one",
+    "answer_options": [
+      "I decide",
+      "We decide together",
+      "I would rather my family handle it"
+    ],
+    "in_side_by_side": "Own column",
+    "why_we_ask": "Sets how every task is worded.",
+    "source": "The Conversation Project",
+    "links": [
+      "R34"
+    ]
+  }
+]

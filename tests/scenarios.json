@@ -1,0 +1,341 @@
+[
+  {
+    "id": "S1",
+    "title": "Getting ahead: healthy parent, paperwork not done",
+    "setup": {
+      "SU2": "With spouse or partner",
+      "SU3": "No",
+      "SU4": "2",
+      "SU6": "65 to 74"
+    },
+    "people": [
+      {
+        "name": "Lead",
+        "role": "Lead caregiver",
+        "sees": "Weekly",
+        "answers": {
+          "LD1": "No",
+          "LD2": "No",
+          "LD5": "No"
+        }
+      },
+      {
+        "name": "Sibling",
+        "role": "Caregiver",
+        "sees": "Monthly",
+        "answers": {
+          "LD1": "No",
+          "LD2": "No",
+          "LD5": "No"
+        }
+      }
+    ],
+    "expected": {
+      "stage": "Getting ahead",
+      "levels": {
+        "Health and medications": "Steady",
+        "Memory and thinking": "Steady",
+        "Daily living and home safety": "Steady",
+        "Legal and documents": "Act",
+        "Money and benefits": "Steady",
+        "Connection and mood": "Steady",
+        "Caregiver capacity": "Steady"
+      },
+      "top3": [
+        "Legal and documents",
+        "Health and medications",
+        "Memory and thinking"
+      ],
+      "today_tasks": [],
+      "this_week_tasks": [],
+      "first_tasks": [],
+      "show_caregiver_item": false,
+      "labels_other_than_aligned": {
+        "LD1": "Shared gap",
+        "LD2": "Shared gap",
+        "LD5": "Shared gap"
+      }
+    }
+  },
+  {
+    "id": "S2",
+    "title": "Blind spots: one sibling sees changes, the other is far away",
+    "setup": {
+      "SU2": "Alone",
+      "SU3": "No",
+      "SU4": "2",
+      "SU6": "75 to 84"
+    },
+    "people": [
+      {
+        "name": "Lead",
+        "role": "Lead caregiver",
+        "sees": "Weekly",
+        "answers": {
+          "HM1": "Yes",
+          "MT1": "Yes",
+          "MT2": "Yes",
+          "LD1": "No"
+        }
+      },
+      {
+        "name": "Sibling",
+        "role": "Caregiver",
+        "sees": "A few times a year",
+        "answers": {
+          "HM1": "Haven't seen",
+          "MT1": "No",
+          "MT2": "Haven't seen",
+          "LD1": "No"
+        }
+      }
+    ],
+    "expected": {
+      "stage": "Things are changing",
+      "levels": {
+        "Health and medications": "Act",
+        "Memory and thinking": "Act",
+        "Daily living and home safety": "Steady",
+        "Legal and documents": "Watch",
+        "Money and benefits": "Steady",
+        "Connection and mood": "Steady",
+        "Caregiver capacity": "Steady"
+      },
+      "top3": [
+        "Health and medications",
+        "Memory and thinking",
+        "Legal and documents"
+      ],
+      "today_tasks": [],
+      "this_week_tasks": [],
+      "first_tasks": [
+        "T-LD1"
+      ],
+      "show_caregiver_item": false,
+      "labels_other_than_aligned": {
+        "HM1": "Blind spot",
+        "MT1": "Talk about it",
+        "MT2": "Blind spot",
+        "LD1": "Shared gap"
+      }
+    }
+  },
+  {
+    "id": "S3",
+    "title": "Crisis: hospital stay last week",
+    "setup": {
+      "SU2": "Alone",
+      "SU3": "Yes",
+      "SU4": "2",
+      "SU6": "85 or older"
+    },
+    "people": [
+      {
+        "name": "Lead",
+        "role": "Lead caregiver",
+        "sees": "Daily",
+        "answers": {
+          "HM4": "Yes",
+          "HM3": "No",
+          "LD1": "No"
+        }
+      },
+      {
+        "name": "Sibling",
+        "role": "Caregiver",
+        "sees": "Monthly",
+        "answers": {
+          "HM4": "Yes",
+          "HM3": "Not sure",
+          "LD1": "Not sure"
+        }
+      }
+    ],
+    "expected": {
+      "stage": "In a crisis",
+      "levels": {
+        "Health and medications": "Watch",
+        "Memory and thinking": "Steady",
+        "Daily living and home safety": "Steady",
+        "Legal and documents": "Watch",
+        "Money and benefits": "Steady",
+        "Connection and mood": "Steady",
+        "Caregiver capacity": "Steady"
+      },
+      "top3": [
+        "Health and medications",
+        "Legal and documents",
+        "Memory and thinking"
+      ],
+      "today_tasks": [],
+      "this_week_tasks": [],
+      "first_tasks": [],
+      "show_caregiver_item": false,
+      "labels_other_than_aligned": {
+        "HM3": "Blind spot",
+        "LD1": "Blind spot"
+      }
+    }
+  },
+  {
+    "id": "S4",
+    "title": "Today flag: possible financial exploitation",
+    "setup": {
+      "SU2": "Alone",
+      "SU3": "No",
+      "SU4": "2",
+      "SU6": "75 to 84"
+    },
+    "people": [
+      {
+        "name": "Lead",
+        "role": "Lead caregiver",
+        "sees": "Weekly",
+        "answers": {
+          "MB5": "Yes"
+        }
+      },
+      {
+        "name": "Sibling",
+        "role": "Caregiver",
+        "sees": "Monthly",
+        "answers": {
+          "MB5": "Haven't seen"
+        }
+      }
+    ],
+    "expected": {
+      "stage": "In a crisis",
+      "levels": {
+        "Health and medications": "Steady",
+        "Memory and thinking": "Steady",
+        "Daily living and home safety": "Steady",
+        "Legal and documents": "Steady",
+        "Money and benefits": "Act",
+        "Connection and mood": "Steady",
+        "Caregiver capacity": "Steady"
+      },
+      "top3": [
+        "Money and benefits",
+        "Health and medications",
+        "Memory and thinking"
+      ],
+      "today_tasks": [
+        "T-MB6"
+      ],
+      "this_week_tasks": [],
+      "first_tasks": [],
+      "show_caregiver_item": false,
+      "labels_other_than_aligned": {
+        "MB5": "Blind spot"
+      }
+    }
+  },
+  {
+    "id": "S5",
+    "title": "Solo caregiver, parent lives alone, driving concern, caregiver overwhelmed",
+    "setup": {
+      "SU2": "Alone",
+      "SU3": "No",
+      "SU4": "Just me",
+      "SU5": "Gentle",
+      "SU6": "75 to 84"
+    },
+    "people": [
+      {
+        "name": "Lead",
+        "role": "Lead caregiver",
+        "sees": "Weekly",
+        "answers": {
+          "DL6": "No",
+          "DL4": "Yes",
+          "CC3": "Yes"
+        }
+      }
+    ],
+    "expected": {
+      "stage": "Things are changing",
+      "levels": {
+        "Health and medications": "Steady",
+        "Memory and thinking": "Steady",
+        "Daily living and home safety": "Act",
+        "Legal and documents": "Steady",
+        "Money and benefits": "Steady",
+        "Connection and mood": "Steady",
+        "Caregiver capacity": "Act"
+      },
+      "top3": [
+        "Daily living and home safety",
+        "Health and medications",
+        "Memory and thinking"
+      ],
+      "today_tasks": [],
+      "this_week_tasks": [
+        "T-DL8"
+      ],
+      "first_tasks": [],
+      "show_caregiver_item": true,
+      "labels_other_than_aligned": {}
+    }
+  },
+  {
+    "id": "S6",
+    "title": "Legal floor: three other categories at Watch, no health care proxy",
+    "setup": {
+      "SU2": "With family",
+      "SU3": "No",
+      "SU4": "3 or more",
+      "SU6": "75 to 84"
+    },
+    "people": [
+      {
+        "name": "Lead",
+        "role": "Lead caregiver",
+        "sees": "Daily",
+        "answers": {
+          "HM2": "No",
+          "MT2": "Yes",
+          "DL6": "No",
+          "LD1": "No"
+        }
+      },
+      {
+        "name": "Sibling",
+        "role": "Caregiver",
+        "sees": "Weekly",
+        "answers": {
+          "HM2": "No",
+          "MT2": "Yes",
+          "DL6": "No",
+          "LD1": "No"
+        }
+      }
+    ],
+    "expected": {
+      "stage": "Things are changing",
+      "levels": {
+        "Health and medications": "Watch",
+        "Memory and thinking": "Watch",
+        "Daily living and home safety": "Watch",
+        "Legal and documents": "Watch",
+        "Money and benefits": "Steady",
+        "Connection and mood": "Steady",
+        "Caregiver capacity": "Steady"
+      },
+      "top3": [
+        "Health and medications",
+        "Memory and thinking",
+        "Legal and documents"
+      ],
+      "today_tasks": [],
+      "this_week_tasks": [],
+      "first_tasks": [
+        "T-LD1"
+      ],
+      "show_caregiver_item": false,
+      "labels_other_than_aligned": {
+        "LD1": "Shared gap"
+      }
+    }
+  }
+]
