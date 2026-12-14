@@ -36,6 +36,17 @@ export function validateContent(content: Content): string[] {
     problems.push(`Document "${name}" is listed twice.`);
   }
 
+  // The rule engine groups questions by the letters at the start of their ID (HM, MT, ...).
+  const categoryOfPrefix = new Map<string, string>();
+  for (const q of content.questions) {
+    const prefix = q.id.match(/^[A-Z]+/)?.[0] ?? "";
+    const first = categoryOfPrefix.get(prefix);
+    if (first === undefined) categoryOfPrefix.set(prefix, q.category);
+    else if (first !== q.category) {
+      problems.push(`Question ${q.id} is in category "${q.category}", but other ${prefix} questions are in "${first}".`);
+    }
+  }
+
   for (const q of content.questions) {
     if (!URGENCY.includes(q.urgency)) problems.push(`Question ${q.id} has an unknown urgency "${q.urgency}".`);
     if (!PASS.includes(q.pass)) problems.push(`Question ${q.id} has an unknown pass "${q.pass}".`);

@@ -27,6 +27,13 @@ describe("content sheet", () => {
     expect(validateContent(broken).join("\n")).toContain("points to task T-ZZ9, which does not exist.");
   });
 
+  it("catches a question filed under the wrong category for its ID", () => {
+    const broken: Content = structuredClone(content);
+    const second = broken.questions.find((q) => q.id === "HM2")!;
+    second.category = "Somewhere else";
+    expect(validateContent(broken).join("\n")).toContain('Question HM2 is in category "Somewhere else"');
+  });
+
   it("catches a rule that mentions an ID that does not exist", () => {
     const broken: Content = structuredClone(content);
     broken.rules[0].then = "Show T-ZZ9";
