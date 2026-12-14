@@ -31,10 +31,18 @@ You need Node.js 22 or newer.
 | Check the code for type and style errors | `npm run typecheck` and `npm run lint` |
 | Build the version that would go live | `npm run build` |
 | Rebuild the content after the sheet changes | `npm run content` |
+| Pack the screens into one file to share with a tester | `npm run preview:build` |
 
 **About the tests:** `npm test` should report everything passing. The example families from the answer
 key run through the real content (`scenarios.test.ts`). Rule edges, question order and the side-by-side
 view each have their own tests.
+
+## Sharing a preview with a tester
+
+`npm run preview:build` writes `preview-dist/index.html`: every screen in one file, with no server and no
+database. Whatever a tester does stays in their own browser tab. It is published as a Claude artifact, and
+republishing the same artifact keeps its link. The print button is left out there, because that page
+cannot print.
 
 ## When the content sheet changes
 
@@ -67,7 +75,8 @@ exists yet. Everything under `src/lib/preview/` is temporary and is replaced whe
 | `src/lib/content/` | Loads the content and checks that its IDs agree |
 | `src/lib/rules/` | The rule engine: `config.ts` holds the settings from the Rules tab, `engine.ts` applies them |
 | `tests/` | Content checks, rule edges, question order, the side-by-side view, the plan, and the example families |
-| `scripts/` | Sheet-to-JSON converter and the rules answer key |
+| `scripts/` | Sheet-to-JSON converter, the rules answer key, and the preview packer |
+| `preview-shell/` | The small wrapper that turns the screens into one shareable file |
 | `supabase/migrations/` | The database tables |
 
 To check the answer key by itself: `python3 scripts/reference_scoring.py`

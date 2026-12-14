@@ -70,13 +70,16 @@ export function SummaryExplorer() {
         </div>
       </div>
       <SummaryScreen summary={summary} date={date} />
-      <button
-        type="button"
-        onClick={() => window.print()}
-        className="rounded-2xl bg-marigold px-5 py-4 text-lg font-bold active:translate-y-px print:hidden"
-      >
-        Print or save as PDF
-      </button>
+      {/* The shareable preview runs inside a frame that cannot print, so the button is left out there. */}
+      {process.env.NEXT_PUBLIC_SHARED_PREVIEW !== "1" && (
+        <button
+          type="button"
+          onClick={() => window.print()}
+          className="rounded-2xl bg-marigold px-5 py-4 text-lg font-bold active:translate-y-px print:hidden"
+        >
+          Print or save as PDF
+        </button>
+      )}
     </div>
   );
 }
