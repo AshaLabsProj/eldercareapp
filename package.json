@@ -13,6 +13,7 @@
     "content": "python3 scripts/sheet_to_json.py content/content.xlsx content/"
   },
   "dependencies": {
+    "@fontsource-variable/atkinson-hyperlegible-next": "^5.3.1",
     "next": "16.5.1",
     "react": "19.3.1",
     "react-dom": "19.3.1"

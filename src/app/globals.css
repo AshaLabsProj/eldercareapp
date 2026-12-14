@@ -1,1 +1,45 @@
 @import "tailwindcss";
+
+/*
+  Design notes
+  - One typeface: Atkinson Hyperlegible Next, drawn for readers with low vision. The loved one reads this too.
+  - Aubergine ink on a pale lilac-grey page. Marigold is the one accent: the main action, and the loved one's own words.
+  - Each caregiver has a "voice" colour. Where answers differ the colours sit side by side; where they agree
+    they merge into one quiet line. That contrast is the one loud thing on the screen.
+*/
+@theme {
+  --font-sans: "Atkinson Hyperlegible Next Variable", ui-sans-serif, system-ui, sans-serif;
+
+  --color-ink: #2a1d3a;
+  --color-ink-soft: #5d5169;
+  --color-paper: #ffffff;
+  --color-mist: #f4f2f7;
+  --color-mist-deep: #e8e3ef;
+  --color-line: #d5cde0;
+  --color-marigold: #f2b233;
+  --color-marigold-pale: #fdf1d3;
+
+  --color-voice-1: #5b3fa3;
+  --color-voice-1-tint: #ece6f8;
+  --color-voice-2: #0f766e;
+  --color-voice-2-tint: #dcf2ee;
+  --color-voice-3: #a23e73;
+  --color-voice-3-tint: #f8e4ee;
+  --color-voice-4: #2f5fa8;
+  --color-voice-4-tint: #e3ecf9;
+}
+
+html {
+  font-size: 112.5%; /* 18px base: comfortable for older eyes on a phone */
+}
+
+body {
+  background: var(--color-mist);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-voice-1);
+  outline-offset: 3px;
+}

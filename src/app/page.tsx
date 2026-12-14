@@ -1,41 +1,55 @@
-import { content } from "@/lib/content";
+import Link from "next/link";
 
-// Milestone 0 home page: proves the app runs on a phone-sized screen and that
-// the content sheet loads. The assessment itself starts in Milestone 1.
+import { SiteHeader } from "@/components/SiteHeader";
+import { Voices } from "@/components/Voices";
+import { content, say } from "@/lib/content";
+import { sampleFamilies } from "@/lib/preview/families";
+import { buildReveal } from "@/lib/reveal/build";
+
+// The home page shows the idea with two real rows from a sample family:
+// one where two siblings see things differently, and one where they agree.
 export default function Home() {
-  const loaded = [
-    { label: "Questions", count: content.questions.length },
-    { label: "Rules", count: content.rules.length },
-    { label: "Tasks", count: content.tasks.length },
-    { label: "Documents", count: content.documents.length },
-  ];
+  const sample = buildReveal(sampleFamilies.find((family) => family.id === "S2")!, content);
+  const differs = sample.sections.find((section) => section.label.key === "Talk about it")?.rows[0];
+  const agrees = sample.sections.find((section) => section.label.key === "Aligned")?.rows[0];
 
   return (
-    <main className="mx-auto flex min-h-dvh max-w-md flex-col gap-8 px-6 py-10">
-      <header className="flex flex-col gap-3">
-        <p className="text-sm font-medium tracking-wide text-[#3d6b66]">Elder care app</p>
-        <h1 className="text-3xl leading-tight font-semibold">Get everyone on the same page, then take it one step at a time.</h1>
-        <p className="text-base leading-relaxed text-[#465957]">
-          Each person answers on their own. Then you see the answers side by side, and one shared plan follows.
-        </p>
-      </header>
+    <main className="mx-auto flex min-h-dvh max-w-md flex-col px-5 pb-10">
+      <SiteHeader />
+      <div className="flex flex-1 flex-col gap-8 pt-4">
+        <div className="flex flex-col gap-4">
+          <h1 className="text-4xl leading-[1.1] font-bold tracking-tight">{say("home.headline")}</h1>
+          <p className="text-lg leading-relaxed text-ink-soft">{say("home.intro")}</p>
+        </div>
 
-      <section aria-labelledby="status" className="rounded-2xl border border-[#d9d2c3] bg-white p-5">
-        <h2 id="status" className="text-sm font-semibold text-[#3d6b66]">
-          Build status: foundation in place
-        </h2>
-        <p className="mt-1 text-sm text-[#465957]">The content sheet is loaded and checked.</p>
-        <dl className="mt-4 grid grid-cols-2 gap-3">
-          {loaded.map((item) => (
-            <div key={item.label} className="rounded-xl bg-[#f7f4ee] px-4 py-3">
-              <dt className="text-sm text-[#465957]">{item.label}</dt>
-              <dd className="text-2xl font-semibold tabular-nums">{item.count}</dd>
-            </div>
-          ))}
-        </dl>
-      </section>
+        <div className="flex flex-col gap-3" aria-label="An example from a sample family">
+          {[differs, agrees].map(
+            (row) =>
+              row && (
+                <div key={row.question.id} className="flex flex-col gap-3 rounded-2xl bg-paper p-4">
+                  <p className="leading-snug font-medium">{row.question.question}</p>
+                  <Voices answers={row.answers} same={row.same} />
+                </div>
+              ),
+          )}
+        </div>
 
-      <p className="text-sm text-[#465957]">Next: the shared assessment and the side-by-side view.</p>
+        <div className="mt-auto flex flex-col gap-3">
+          <Link
+            href="/assessment"
+            className="rounded-2xl bg-marigold px-5 py-4 text-center text-lg font-bold active:translate-y-px"
+          >
+            Answer the questions
+          </Link>
+          <Link
+            href="/reveal"
+            className="rounded-2xl border-2 border-ink px-5 py-4 text-center text-lg font-bold active:translate-y-px"
+          >
+            See a sample family
+          </Link>
+          <p className="pt-1 text-sm text-ink-soft">{say("preview.notice")}</p>
+        </div>
+      </div>
     </main>
   );
 }
