@@ -36,6 +36,30 @@ export const RULES = {
   legalFloorQuestions: ["LD1", "LD2"],
   /** R14. */
   overwhelmedQuestion: "CC3",
+
+  /** R28 to R30: the pace answer is recognised by its first word. */
+  pace: { question: "SU5", gentle: "Gentle", steady: "Steady", fast: "Fast" },
+  /** R28: one person doing all of it. */
+  solo: { question: "SU4", answer: "Just me" },
+  /** R31: who looks after what when the work is shared. The last lane has no single owner. */
+  lanes: [
+    { key: "health", categories: ["HM", "MT", "DL"] },
+    { key: "money", categories: ["MB"] },
+    { key: "legal", categories: ["LD"] },
+    { key: "shared", categories: ["CM"] },
+  ],
+  /** R18: shown in a crisis whatever else is true. */
+  crisisAlways: ["T-HM4"],
+  /** R32: Medicare tasks do not apply under 65. */
+  under65: { question: "SU6", answer: "Under 65", hides: ["T-HM1", "T-MB3"] },
+  /** R33: with a diagnosis, planning replaces "ask for a memory check". */
+  memoryDiagnosis: { question: "SU7", includes: "Memory condition or dementia", hides: ["T-MT2"] },
+  /** R34: the loved one wants to make their own decisions. */
+  decidesThemselves: { question: "LO6", answer: "I decide" },
+  /** R41: offered once the first steps are done. */
+  outsideReview: "T-WP1",
+  /** Rule and setup IDs that can appear in a task's "Triggered by" column. */
+  taskTriggers: { recentEvent: "SU3", sharedWork: "R31", memoryDiagnosis: "R33" },
 } as const;
 
 export const LEVEL_ORDER = ["Act", "Watch", "Steady"] as const;

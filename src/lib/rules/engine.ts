@@ -64,6 +64,26 @@ export function revealLabels(family: FamilyInput, content: Content): Record<stri
  * Must agree with scripts/reference_scoring.py for every family in tests/scenarios.json.
  */
 export function evaluate(family: FamilyInput, content: Content): Evaluation {
+  return analyze(family, content).evaluation;
+}
+
+/** Everything `evaluate` works out, plus the working that the plan screen needs. */
+export interface Analysis {
+  evaluation: Evaluation;
+  /** IDs of the questions that got their concern answer from a caregiver. */
+  concernIds: Set<string>;
+  /** Level per category code (HM, MT, ...). */
+  levelByCode: Map<string, Level>;
+  /** Display name per category code, from the content. */
+  nameByCode: Map<string, string>;
+  /** The top three as category codes, in the same order as `evaluation.top3`. */
+  top3Codes: string[];
+  /** The stage this family would be in without the crisis triggers. Used once things have settled. */
+  calmStage: Stage;
+  recentEvent: boolean;
+}
+
+export function analyze(family: FamilyInput, content: Content): Analysis {
   const { setup } = family;
   const caregivers = caregiversOf(family);
   const scoredCodes: string[] = [...RULES.rankOrder, RULES.caregiverCategory];
@@ -112,11 +132,11 @@ export function evaluate(family: FamilyInput, content: Content): Evaluation {
   const recentEvent =
     setup[eventQuestion] === eventAnswer || caregivers.some((person) => person.answers[eventQuestion] === eventAnswer);
   const stageLevels = RULES.stageCategories.filter(present).map(levelOf);
-  let stage: Stage;
-  if (recentEvent || todayTasks.length > 0) stage = "In a crisis";
-  else if (stageLevels.includes("Act") || stageLevels.filter((level) => level === "Watch").length >= 2) {
-    stage = "Things are changing";
-  } else stage = "Getting ahead";
+  const calmStage: Stage =
+    stageLevels.includes("Act") || stageLevels.filter((level) => level === "Watch").length >= 2
+      ? "Things are changing"
+      : "Getting ahead";
+  const stage: Stage = recentEvent || todayTasks.length > 0 ? "In a crisis" : calmStage;
 
   // R11: rank by level. Sorting is stable, so ties keep the order in RULES.rankOrder.
   const ranked = RULES.rankOrder
@@ -138,7 +158,7 @@ export function evaluate(family: FamilyInput, content: Content): Evaluation {
   const labels = revealLabels(family, content);
   const labelsOtherThanAligned = Object.fromEntries(Object.entries(labels).filter(([, label]) => label !== "Aligned"));
 
-  return {
+  const evaluation: Evaluation = {
     stage,
     levels: Object.fromEntries(scoredCodes.filter(present).map((code) => [nameOf.get(code)!, levelOf(code)])),
     top3: top3.map((code) => nameOf.get(code)!),
@@ -148,4 +168,5 @@ export function evaluate(family: FamilyInput, content: Content): Evaluation {
     show_caregiver_item: concernIds.has(RULES.overwhelmedQuestion), // R14
     labels_other_than_aligned: labelsOtherThanAligned,
   };
+  return { evaluation, concernIds, levelByCode, nameByCode: nameOf, top3Codes: top3, calmStage, recentEvent };
 }
