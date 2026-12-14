@@ -5,6 +5,7 @@ export type Urgency = "Today" | "This week" | "Routine";
 export type Pass = "Core" | "Follow-up";
 export type WhenShown = "Proactive" | "Reactive" | "This week" | "Today";
 export type YesNo = "Yes" | "No";
+export type AnswerType = "One" | "Several" | "Up to 3" | "Text";
 
 export interface Question {
   id: string;
@@ -20,6 +21,7 @@ export interface Question {
   why_we_ask: string;
   source: string;
   links: string[];
+  answer_type: AnswerType;
 }
 
 export interface Rule {
@@ -58,9 +60,27 @@ export interface DocumentItem {
   related_task: string;
 }
 
+/** A side-by-side label. `key` is what the rule engine returns; `shown_as` is what people read. */
+export interface Label {
+  key: string;
+  shown_as: string;
+  meaning: string;
+  prompt: string;
+  order: number;
+}
+
+/** One of the app's own sentences. `text` may hold placeholders such as {total}. */
+export interface Wording {
+  key: string;
+  where: string;
+  text: string;
+}
+
 export interface Content {
   questions: Question[];
   rules: Rule[];
   tasks: Task[];
   documents: DocumentItem[];
+  labels: Label[];
+  wording: Wording[];
 }

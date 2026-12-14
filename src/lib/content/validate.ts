@@ -1,9 +1,11 @@
 import type { Content } from "./types";
+import { LABEL_KEYS, WORDING_KEYS } from "./wording-keys";
 
 const URGENCY = ["Today", "This week", "Routine"];
 const PASS = ["Core", "Follow-up"];
 const WHEN_SHOWN = ["Proactive", "Reactive", "This week", "Today"];
 const YES_NO = ["Yes", "No"];
+const ANSWER_TYPES = ["One", "Several", "Up to 3", "Text"];
 
 // Matches the IDs used in the content sheet: tasks (T-HM1), rules (R07), questions (HM1).
 const ID_IN_TEXT = /\b(?:T-[A-Z]{2}\d+|R\d{2}|[A-Z]{2}\d+)\b/g;
@@ -50,6 +52,9 @@ export function validateContent(content: Content): string[] {
   for (const q of content.questions) {
     if (!URGENCY.includes(q.urgency)) problems.push(`Question ${q.id} has an unknown urgency "${q.urgency}".`);
     if (!PASS.includes(q.pass)) problems.push(`Question ${q.id} has an unknown pass "${q.pass}".`);
+    if (!ANSWER_TYPES.includes(q.answer_type)) {
+      problems.push(`Question ${q.id} has an unknown answer type "${q.answer_type}".`);
+    }
     if (!Number.isInteger(q.weight) || q.weight < 0 || q.weight > 3) {
       problems.push(`Question ${q.id} has weight ${q.weight}. It must be 0, 1, 2 or 3.`);
     }
@@ -85,6 +90,19 @@ export function validateContent(content: Content): string[] {
     if (!taskIds.has(d.related_task)) {
       problems.push(`Document "${d.document}" points to task ${d.related_task}, which does not exist.`);
     }
+  }
+
+  const labelKeys = new Set(content.labels.map((l) => l.key));
+  for (const key of LABEL_KEYS) {
+    if (!labelKeys.has(key)) problems.push(`The Labels tab has no row with the key "${key}".`);
+  }
+  for (const label of content.labels) {
+    if (!label.shown_as) problems.push(`Label "${label.key}" has nothing in "Shown as".`);
+  }
+
+  const wordingText = new Map(content.wording.map((w) => [w.key, w.text]));
+  for (const key of WORDING_KEYS) {
+    if (!wordingText.get(key)) problems.push(`The Wording tab has no text for "${key}".`);
   }
 
   return problems;

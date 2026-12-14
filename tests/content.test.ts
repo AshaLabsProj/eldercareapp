@@ -34,6 +34,15 @@ describe("content sheet", () => {
     expect(validateContent(broken).join("\n")).toContain('Question HM2 is in category "Somewhere else"');
   });
 
+  it("catches a missing sentence or label", () => {
+    const broken: Content = structuredClone(content);
+    broken.wording = broken.wording.filter((w) => w.key !== "reveal.title");
+    broken.labels = broken.labels.filter((l) => l.key !== "Blind spot");
+    const problems = validateContent(broken);
+    expect(problems).toContain('The Wording tab has no text for "reveal.title".');
+    expect(problems).toContain('The Labels tab has no row with the key "Blind spot".');
+  });
+
   it("catches a rule that mentions an ID that does not exist", () => {
     const broken: Content = structuredClone(content);
     broken.rules[0].then = "Show T-ZZ9";

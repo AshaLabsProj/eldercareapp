@@ -21,7 +21,8 @@
     "links": [
       "R02",
       "R23"
-    ]
+    ],
+    "answer_type": "One"
   },
   {
     "id": "SU2",
@@ -43,7 +44,8 @@
     "source": "App design",
     "links": [
       "R36"
-    ]
+    ],
+    "answer_type": "One"
   },
   {
     "id": "SU3",
@@ -64,7 +66,8 @@
     "source": "App design",
     "links": [
       "R07"
-    ]
+    ],
+    "answer_type": "One"
   },
   {
     "id": "SU4",
@@ -86,7 +89,8 @@
     "links": [
       "R28",
       "R31"
-    ]
+    ],
+    "answer_type": "One"
   },
   {
     "id": "SU5",
@@ -110,7 +114,8 @@
       "R29",
       "R30",
       "R39"
-    ]
+    ],
+    "answer_type": "One"
   },
   {
     "id": "SU6",
@@ -132,7 +137,8 @@
     "source": "App design",
     "links": [
       "R32"
-    ]
+    ],
+    "answer_type": "One"
   },
   {
     "id": "SU7",
@@ -158,7 +164,8 @@
     "source": "App design",
     "links": [
       "R33"
-    ]
+    ],
+    "answer_type": "Several"
   },
   {
     "id": "HM1",
@@ -180,7 +187,8 @@
     "source": "National Institute on Aging; Caregiver Action Network",
     "links": [
       "T-HM2"
-    ]
+    ],
+    "answer_type": "One"
   },
   {
     "id": "HM2",
@@ -202,7 +210,8 @@
     "source": "Medicare.gov; National Institute on Aging",
     "links": [
       "T-HM1"
-    ]
+    ],
+    "answer_type": "One"
   },
   {
     "id": "HM3",
@@ -224,7 +233,8 @@
     "source": "Caregiver Action Network",
     "links": [
       "T-HM2"
-    ]
+    ],
+    "answer_type": "One"
   },
   {
     "id": "HM4",
@@ -246,7 +256,8 @@
     "source": "Medicare.gov",
     "links": [
       "T-HM4"
-    ]
+    ],
+    "answer_type": "One"
   },
   {
     "id": "HM5",
@@ -269,7 +280,8 @@
     "links": [
       "T-HM5",
       "T-DL5"
-    ]
+    ],
+    "answer_type": "One"
   },
   {
     "id": "HM6",
@@ -291,7 +303,8 @@
     "source": "National Institute on Aging",
     "links": [
       "T-HM6"
-    ]
+    ],
+    "answer_type": "One"
   },
   {
     "id": "HM7",
@@ -313,7 +326,8 @@
     "source": "Caregiver Action Network",
     "links": [
       "T-HM3"
-    ]
+    ],
+    "answer_type": "One"
   },
   {
     "id": "MT1",
@@ -336,7 +350,8 @@
     "links": [
       "T-MT1",
       "T-MT2"
-    ]
+    ],
+    "answer_type": "One"
   },
   {
     "id": "MT2",
@@ -359,7 +374,8 @@
     "links": [
       "T-MT1",
       "T-MT2"
-    ]
+    ],
+    "answer_type": "One"
   },
   {
     "id": "MT3",
@@ -382,7 +398,8 @@
     "links": [
       "T-MT1",
       "T-MT2"
-    ]
+    ],
+    "answer_type": "One"
   },
   {
     "id": "MT6",
@@ -404,7 +421,8 @@
     "source": "Alzheimer's Association",
     "links": [
       "T-MT5"
-    ]
+    ],
+    "answer_type": "One"
   },
   {
     "id": "MT4",
@@ -427,7 +445,8 @@
     "links": [
       "T-MT1",
       "T-MB1"
-    ]
+    ],
+    "answer_type": "One"
   },
   {
     "id": "MT5",
@@ -450,7 +469,8 @@
     "links": [
       "T-MT1",
       "T-MT3"
-    ]
+    ],
+    "answer_type": "One"
   },
   {
     "id": "MT7",
@@ -472,7 +492,8 @@
     "source": "National Institute on Aging; Medicare.gov",
     "links": [
       "T-MT2"
-    ]
+    ],
+    "answer_type": "One"
   },
   {
     "id": "DL1",
@@ -495,7 +516,8 @@
     "links": [
       "T-DL1",
       "T-DL2"
-    ]
+    ],
+    "answer_type": "One"
   },
   {
     "id": "DL2",
@@ -518,7 +540,8 @@
     "links": [
       "T-DL3",
       "T-DL4"
-    ]
+    ],
+    "answer_type": "One"
   },
   {
     "id": "DL4",
@@ -541,7 +564,8 @@
     "source": "National Institute on Aging; AARP",
     "links": [
       "T-DL8"
-    ]
+    ],
+    "answer_type": "One"
   },
   {
     "id": "DL6",
@@ -563,7 +587,8 @@
     "source": "National Institute on Aging",
     "links": [
       "T-DL6"
-    ]
+    ],
+    "answer_type": "One"
   },
   {
     "id": "DL3",
@@ -586,7 +611,8 @@
     "links": [
       "T-DL3",
       "T-DL5"
-    ]
+    ],
+    "answer_type": "One"
   },
   {
     "id": "DL5",
@@ -608,7 +634,8 @@
     "source": "National Institute on Aging; National Council on Aging",
     "links": [
       "T-DL2"
-    ]
+    ],
+    "answer_type": "One"
   },
   {
     "id": "DL7",
@@ -630,7 +657,8 @@
     "source": "Eldercare Locator",
     "links": [
       "T-DL7"
-    ]
+    ],
+    "answer_type": "One"
   },
   {
     "id": "MB1",
@@ -652,7 +680,8 @@
     "source": "AARP",
     "links": [
       "T-MB1"
-    ]
+    ],
+    "answer_type": "One"
   },
   {
     "id": "MB2",
@@ -674,7 +703,8 @@
     "source": "AARP; Family Caregiver Alliance",
     "links": [
       "T-MB1"
-    ]
+    ],
+    "answer_type": "One"
   },
   {
     "id": "MB3",
@@ -697,7 +727,8 @@
     "links": [
       "T-MB2",
       "T-MB3"
-    ]
+    ],
+    "answer_type": "One"
   },
   {
     "id": "MB5",
@@ -719,7 +750,8 @@
     "source": "National Center on Elder Abuse",
     "links": [
       "T-MB6"
-    ]
+    ],
+    "answer_type": "One"
   },
   {
     "id": "MB4",
@@ -741,7 +773,8 @@
     "source": "National Council on Aging",
     "links": [
       "T-MB4"
-    ]
+    ],
+    "answer_type": "One"
   },
   {
     "id": "MB6",
@@ -763,7 +796,8 @@
     "source": "Medicare.gov; National Academy of Elder Law Attorneys",
     "links": [
       "T-MB5"
-    ]
+    ],
+    "answer_type": "One"
   },
   {
     "id": "LD1",
@@ -785,7 +819,8 @@
     "source": "The Conversation Project; National Academy of Elder Law Attorneys",
     "links": [
       "T-LD1"
-    ]
+    ],
+    "answer_type": "One"
   },
   {
     "id": "LD2",
@@ -807,7 +842,8 @@
     "source": "National Academy of Elder Law Attorneys",
     "links": [
       "T-LD2"
-    ]
+    ],
+    "answer_type": "One"
   },
   {
     "id": "LD4",
@@ -829,7 +865,8 @@
     "source": "National Academy of Elder Law Attorneys",
     "links": [
       "T-LD4"
-    ]
+    ],
+    "answer_type": "One"
   },
   {
     "id": "LD5",
@@ -851,7 +888,8 @@
     "source": "AARP",
     "links": [
       "T-LD5"
-    ]
+    ],
+    "answer_type": "One"
   },
   {
     "id": "LD3",
@@ -873,7 +911,8 @@
     "source": "The Conversation Project",
     "links": [
       "T-LD3"
-    ]
+    ],
+    "answer_type": "One"
   },
   {
     "id": "LD6",
@@ -895,7 +934,8 @@
     "source": "Caregiver Action Network",
     "links": [
       "T-HM3"
-    ]
+    ],
+    "answer_type": "One"
   },
   {
     "id": "LD7",
@@ -917,7 +957,8 @@
     "source": "National Academy of Elder Law Attorneys",
     "links": [
       "T-LD6"
-    ]
+    ],
+    "answer_type": "One"
   },
   {
     "id": "CM1",
@@ -939,7 +980,8 @@
     "source": "National Institute on Aging",
     "links": [
       "T-CM1"
-    ]
+    ],
+    "answer_type": "One"
   },
   {
     "id": "CM3",
@@ -961,7 +1003,8 @@
     "source": "National Institute on Aging",
     "links": [
       "T-CM3"
-    ]
+    ],
+    "answer_type": "One"
   },
   {
     "id": "CM6",
@@ -983,7 +1026,8 @@
     "source": "National Center on Elder Abuse",
     "links": [
       "T-CM5"
-    ]
+    ],
+    "answer_type": "One"
   },
   {
     "id": "CM2",
@@ -1005,7 +1049,8 @@
     "source": "National Institute on Aging",
     "links": [
       "T-CM2"
-    ]
+    ],
+    "answer_type": "One"
   },
   {
     "id": "CM4",
@@ -1027,7 +1072,8 @@
     "source": "National Institute on Aging",
     "links": [
       "T-CM4"
-    ]
+    ],
+    "answer_type": "One"
   },
   {
     "id": "CM5",
@@ -1050,7 +1096,8 @@
     "links": [
       "T-DL5",
       "T-CM1"
-    ]
+    ],
+    "answer_type": "One"
   },
   {
     "id": "CC1",
@@ -1072,7 +1119,8 @@
     "source": "Family Caregiver Alliance; National Alliance for Caregiving",
     "links": [
       "T-CC1"
-    ]
+    ],
+    "answer_type": "One"
   },
   {
     "id": "CC2",
@@ -1093,7 +1141,8 @@
     "source": "ARCH National Respite Network",
     "links": [
       "T-CC1"
-    ]
+    ],
+    "answer_type": "One"
   },
   {
     "id": "CC3",
@@ -1114,7 +1163,8 @@
     "source": "Family Caregiver Alliance; Caregiver Action Network",
     "links": [
       "T-CC2"
-    ]
+    ],
+    "answer_type": "One"
   },
   {
     "id": "CC4",
@@ -1135,7 +1185,8 @@
     "source": "Family Caregiver Alliance; AARP",
     "links": [
       "T-CC3"
-    ]
+    ],
+    "answer_type": "One"
   },
   {
     "id": "CC5",
@@ -1155,7 +1206,8 @@
     "source": "Aging Life Care Association",
     "links": [
       "T-CC4"
-    ]
+    ],
+    "answer_type": "One"
   },
   {
     "id": "CC6",
@@ -1176,7 +1228,8 @@
     "source": "Family Caregiver Alliance",
     "links": [
       "T-CC5"
-    ]
+    ],
+    "answer_type": "One"
   },
   {
     "id": "CC7",
@@ -1197,7 +1250,8 @@
     "source": "Family Caregiver Alliance",
     "links": [
       "T-CC6"
-    ]
+    ],
+    "answer_type": "One"
   },
   {
     "id": "LO1",
@@ -1223,7 +1277,8 @@
     "source": "The Conversation Project",
     "links": [
       "R27"
-    ]
+    ],
+    "answer_type": "Up to 3"
   },
   {
     "id": "LO2",
@@ -1249,7 +1304,8 @@
     "source": "National Institute on Aging",
     "links": [
       "R27"
-    ]
+    ],
+    "answer_type": "Several"
   },
   {
     "id": "LO3",
@@ -1270,7 +1326,8 @@
     "links": [
       "R35",
       "T-LD1"
-    ]
+    ],
+    "answer_type": "Text"
   },
   {
     "id": "LO4",
@@ -1294,7 +1351,8 @@
     "source": "The Conversation Project",
     "links": [
       "R27"
-    ]
+    ],
+    "answer_type": "Up to 3"
   },
   {
     "id": "LO5",
@@ -1313,7 +1371,8 @@
     "source": "The Conversation Project",
     "links": [
       "R27"
-    ]
+    ],
+    "answer_type": "Text"
   },
   {
     "id": "LO6",
@@ -1334,6 +1393,7 @@
     "source": "The Conversation Project",
     "links": [
       "R34"
-    ]
+    ],
+    "answer_type": "One"
   }
 ]

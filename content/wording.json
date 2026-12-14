@@ -1,0 +1,112 @@
+[
+  {
+    "key": "home.headline",
+    "where": "Home",
+    "text": "Get everyone on the same page, then take it one step at a time."
+  },
+  {
+    "key": "home.intro",
+    "where": "Home",
+    "text": "Each of you answers on your own. Then you see the answers side by side, and one shared plan follows."
+  },
+  {
+    "key": "preview.notice",
+    "where": "Preview screens",
+    "text": "This is a preview. Your answers stay on this phone and are not saved."
+  },
+  {
+    "key": "sample.notice",
+    "where": "Sample family screens",
+    "text": "A sample family, so you can see how this works. Where the sample gives no answer, we show the answer that raises no concern."
+  },
+  {
+    "key": "assessment.intro.title",
+    "where": "Before the questions",
+    "text": "A few questions about what you have seen"
+  },
+  {
+    "key": "assessment.intro.body",
+    "where": "Before the questions",
+    "text": "It takes about 10 minutes. Answer from what you have seen yourself. \"Haven't seen\" is a good answer."
+  },
+  {
+    "key": "assessment.intro.private",
+    "where": "Before the questions",
+    "text": "Nobody sees your answers until everyone has finished theirs."
+  },
+  {
+    "key": "assessment.followup",
+    "where": "When follow-up questions appear",
+    "text": "Thank you. A few more on this, so the plan fits."
+  },
+  {
+    "key": "assessment.done.title",
+    "where": "After the last question",
+    "text": "That is everything. Thank you."
+  },
+  {
+    "key": "assessment.done.body",
+    "where": "After the last question",
+    "text": "Noticing these things, and saying them plainly, is the hard part. When everyone has answered, you will see how you each see things."
+  },
+  {
+    "key": "reveal.title",
+    "where": "Side-by-side view",
+    "text": "How you each see things"
+  },
+  {
+    "key": "reveal.summary",
+    "where": "Side-by-side view",
+    "text": "You see {aligned} of {total} things the same way."
+  },
+  {
+    "key": "reveal.summary.rest",
+    "where": "Side-by-side view",
+    "text": "The rest are below, starting with what is worth a conversation."
+  },
+  {
+    "key": "reveal.summary.all",
+    "where": "Side-by-side view",
+    "text": "You see all {total} things the same way. That is a strong place to plan from."
+  },
+  {
+    "key": "reveal.sees",
+    "where": "Side-by-side view",
+    "text": "Sees them: {frequency}"
+  },
+  {
+    "key": "reveal.everyone",
+    "where": "Side-by-side view",
+    "text": "Everyone: {answer}"
+  },
+  {
+    "key": "reveal.not_asked",
+    "where": "Side-by-side view",
+    "text": "Not asked"
+  },
+  {
+    "key": "reveal.one_person",
+    "where": "Side-by-side view",
+    "text": "Only one person has answered so far, so there is nothing to compare yet."
+  },
+  {
+    "key": "reveal.load.title",
+    "where": "Side-by-side view",
+    "text": "What each of you is carrying"
+  },
+  {
+    "key": "reveal.load.body",
+    "where": "Side-by-side view",
+    "text": "This is not a comparison. It is here so the work can be shared fairly."
+  },
+  {
+    "key": "reveal.loved_one.title",
+    "where": "Side-by-side view",
+    "text": "In their own words"
+  },
+  {
+    "key": "reveal.loved_one.body",
+    "where": "Side-by-side view",
+    "text": "Keep this in view as you plan. It is their life."
+  }
+]

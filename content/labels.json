@@ -1,0 +1,37 @@
+[
+  {
+    "key": "Talk about it",
+    "shown_as": "Talk about it",
+    "meaning": "You have seen this differently. That is useful: it gives you something specific to compare notes on.",
+    "prompt": "Each share one thing you have seen, and when. You do not have to agree today.",
+    "order": 1
+  },
+  {
+    "key": "Blind spot",
+    "shown_as": "Blind spot",
+    "meaning": "One of you has seen this and the other has not had the chance to. Nobody is wrong.",
+    "prompt": "Whoever has seen it: share what happened, when, and how often.",
+    "order": 2
+  },
+  {
+    "key": "Find out",
+    "shown_as": "Find out",
+    "meaning": "Nobody has been in a position to see this yet.",
+    "prompt": "Decide who will look into it on the next visit or call.",
+    "order": 3
+  },
+  {
+    "key": "Shared gap",
+    "shown_as": "Shared gap",
+    "meaning": "You agree this is not in place yet. It goes straight into your plan.",
+    "prompt": "",
+    "order": 4
+  },
+  {
+    "key": "Aligned",
+    "shown_as": "Aligned",
+    "meaning": "You see this the same way.",
+    "prompt": "",
+    "order": 5
+  }
+]

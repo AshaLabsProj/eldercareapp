@@ -11,12 +11,14 @@ from openpyxl import load_workbook
 
 KEYS = {
     "Questions": ["id", "category", "question", "concern_answer", "weight", "urgency", "pass", "who_answers",
-                  "answer_options", "in_side_by_side", "why_we_ask", "source", "links"],
+                  "answer_options", "in_side_by_side", "why_we_ask", "source", "links", "answer_type"],
     "Rules": ["id", "group", "when", "then", "why"],
     "Tasks": ["id", "category", "do_this", "when_shown", "crisis_kit", "time", "cost", "who_confirms", "ask_them",
               "with_loved_one", "triggered_by", "step", "document", "where_to_go", "link"],
     "Documents": ["document", "why_it_matters", "category", "crisis_kit", "status_options", "who_helps",
                   "related_task"],
+    "Labels": ["key", "shown_as", "meaning", "prompt", "order"],
+    "Wording": ["key", "where", "text"],
 }
 LISTS = {"links", "triggered_by"}
 SLASH_LISTS = {"answer_options", "status_options"}
