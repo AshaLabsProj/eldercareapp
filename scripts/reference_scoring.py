@@ -55,7 +55,8 @@ def evaluate(scenario, questions):
 
     today, this_week = urgent("Today"), urgent("This week")
 
-    if setup.get("SU3") == "Yes" or today:                    # R07
+    recent_event = setup.get("SU3") == "Yes" or any(p["answers"].get("SU3") == "Yes" for p in caregivers)
+    if recent_event or today:                                 # R07
         stage = "In a crisis"
     elif any(levels[c] == "Act" for c in CONDITION) or sum(levels[c] == "Watch" for c in CONDITION) >= 2:  # R08
         stage = "Things are changing"
@@ -77,8 +78,8 @@ def evaluate(scenario, questions):
             if q["in_side_by_side"] != "Yes" or not q["weight"]:
                 continue
             given = [ans(p, q) for p in caregivers]
-            clear = {a for a in given if a in ("Yes", "No")}
-            if clear == {"Yes", "No"}:                        # R22
+            clear = {a for a in given if a not in UNSEEN}     # includes answers like "Doesn't drive"
+            if len(clear) >= 2:                               # R22: two different clear answers
                 label = "Talk about it"
             elif clear and any(a in UNSEEN for a in given):   # R23
                 label = "Blind spot"

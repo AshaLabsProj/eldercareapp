@@ -337,5 +337,71 @@
         "LD1": "Shared gap"
       }
     }
+  },
+  {
+    "id": "S7",
+    "title": "Siblings disagree on whether the parent still drives, and one reports a recent ER visit",
+    "setup": {
+      "SU2": "With spouse or partner",
+      "SU4": "2",
+      "SU6": "75 to 84"
+    },
+    "people": [
+      {
+        "name": "Lead",
+        "role": "Lead caregiver",
+        "sees": "Weekly",
+        "answers": {
+          "SU3": "Yes",
+          "DL4": "Yes",
+          "HM4": "Yes"
+        }
+      },
+      {
+        "name": "Sibling",
+        "role": "Caregiver",
+        "sees": "A few times a year",
+        "answers": {
+          "SU3": "No",
+          "DL4": "Doesn't drive",
+          "HM4": "Not sure"
+        }
+      },
+      {
+        "name": "Mum",
+        "role": "Loved one",
+        "answers": {
+          "LO6": "I decide",
+          "HM1": "Yes"
+        }
+      }
+    ],
+    "expected": {
+      "stage": "In a crisis",
+      "levels": {
+        "Health and medications": "Watch",
+        "Memory and thinking": "Steady",
+        "Daily living and home safety": "Act",
+        "Legal and documents": "Steady",
+        "Money and benefits": "Steady",
+        "Connection and mood": "Steady",
+        "Caregiver capacity": "Steady"
+      },
+      "top3": [
+        "Daily living and home safety",
+        "Health and medications",
+        "Memory and thinking"
+      ],
+      "today_tasks": [],
+      "this_week_tasks": [
+        "T-DL8"
+      ],
+      "first_tasks": [],
+      "show_caregiver_item": false,
+      "labels_other_than_aligned": {
+        "HM4": "Blind spot",
+        "DL4": "Talk about it"
+      }
+    }
   }
 ]
